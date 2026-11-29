@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-11-28T13:48:39.698Z",
+  "generatedAt": "2026-11-29T13:55:18.048Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -12,7 +12,7 @@
       "candidateId": "roussel",
       "platform": "site-officiel",
       "account": "https://www.pcf.fr/",
-      "error": "aucun flux : accueil lu, aucun flux déclaré"
+      "error": "aucun flux : accueil 403, aucun flux déclaré"
     },
     {
       "candidateId": "tondelier",
@@ -988,6 +988,27 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-b272436d9b7f13bb",
+      "title": "Comment les mots de l’extrême droite ont contaminé peu à peu le reste de l’échiquier politique",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/11/29/comment-les-mots-de-l-extreme-droite-ont-contamine-peu-a-peu-le-reste-de-l-echiquier-politique_6816229_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-11-29T04:45:09.000Z",
+      "collectedAt": "2026-11-29T13:55:15.454Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-718e5cc5f32d4f59",
+      "title": "&#xC9;cole catholique de Vend&#xE9;e : Bruno Retailleau recrute-t-il ses collaborateurs &#xE0; l&#x2019;ICES de Philippe de Villiers ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/ecole-catholique-de-vendee-bruno-retailleau-recrute-t-il-ses-collaborateurs-a-l-ices-de-philippe-de-villiers_8304780.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-11-28T16:44:21.000Z",
+      "collectedAt": "2026-11-29T13:55:17.103Z",
+      "likelyCandidates": [
+        "philippe",
+        "retailleau"
+      ]
+    },
     {
       "id": "veille-checknews-68510e3db1d71e82",
       "title": "Ecrits antisémites : est-il vrai que Jordan Bardella a choisi «la procédure la plus lente» pour attaquer «Mediapart» ?",
@@ -3747,26 +3768,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-09-02T15:14:41.000Z",
       "collectedAt": "2026-09-04T21:03:40.069Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-60e2c904c5e387cb",
-      "title": "Présidentielle 2027 : Bruno Retailleau, une approche très libérale du dérèglement climatique",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/02/presidentielle-2027-bruno-retailleau-defend-des-solutions-issues-du-progres-technologique-pour-lutter-contre-le-dereglement-climatique_6764452_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-02T14:00:08.000Z",
-      "collectedAt": "2026-09-04T21:03:37.955Z",
-      "likelyCandidates": [
-        "retailleau"
-      ]
-    },
-    {
-      "id": "veille-vrai-ou-faux-9c5c86220aef3926",
-      "title": "VRAI OU FAUX. La r&#xE9;forme du concours des enseignants a-t-elle permis de \"recruter quasiment &#xE0; plein\", comme l'affirme le ministre de l'Education nationale&#xA0;?",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-la-reforme-du-concours-des-enseignants-a-t-elle-permis-de-recruter-quasiment-a-plein-comme-l-affirme-le-ministre-de-l-education-nationale_8171921.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-02T10:03:37.000Z",
-      "collectedAt": "2026-09-04T21:03:39.325Z",
       "likelyCandidates": []
     }
   ]
