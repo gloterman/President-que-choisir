@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-11-29T13:55:18.048Z",
+  "generatedAt": "2026-11-30T16:28:30.580Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,19 @@
     }
   ],
   "quotes": [
+    {
+      "id": "site-9d9a6b2f924c9582",
+      "candidateId": "melenchon",
+      "platform": "site-officiel",
+      "account": "melenchon2027.fr",
+      "postId": "9d9a6b2f924c9582",
+      "url": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
+      "text": "Réponse de la France insoumise au manifeste pour garantir le droit à l’alimentation — Ce lundi 30 novembre, plus de 130 associations et de 300 scientifiques et professionnels de santé ont publié un manifeste pour garantir le droit à toutes et tous de bien manger. Le programme de la France insoumise et son candidat à l’élection présidentielle Jean-Luc Mélenchon saluent cette initiative et appuient toutes les mesures qu’il préconise. Assurer la transparence des prix et l’encadrement des marges des distributeurs et des industriels sur les produits sains et durables, en commençant par imposer la vente de 100 produits sains à prix coûtant dans l’ensemble des supermarchés en France. Dès son arrivée au pouvoir, le gouvernement insoumis prendra un décret bloquant les prix de produits alimentaires de première nécessité afin de garantir l&rsquo;accès à cinq fruits et légumes de saison, en s&rsquo;inspirant du « bouclier qualité prix » aujourd&rsquo;hui en vigueur dans les Outre-mer. En parallèle, nous prévoyons de plafonner le prix des produits alimentaires en fixant des coefficients multiplicateurs et en encadrant les marges des industries agroalimentaires et de la grande distribution. Reconnaître et garantir le droit à l’alimentation dans la loi pour assurer à chacun un accès digne à une alimentation saine, durable et choisie. Le droit à l’alimentation figure dans la Déclaration universelle des droits de l’homme de 1948 et dans le droit international. Pourtant, il n’est pas effectif en France. La politique alimentaire et agricole de la France insoumise sera entièrement dédiée à le faire respecter en rompant avec l&rsquo;agrobusiness qui spécule sur les produits alimentaires, ne rémunère pas les producteurs et empoisonne les sols, notre eau et notre alimentation. Nous organiserons donc la bifurcation agroécologique. En parallèle, nous créerons un état d’urgence sociale, nous augmenterons les minimas sociaux et le SMIC à 1700 euros nets, les salaires seront indexés sur le coût de la vie, les APL seront augmentées, les jeunes en formation toucheront une allocation d’autonomie de 1337 euros… Cette hausse du pouvoir d’achat des classes populaires devra assurer à chacun la possibilité d’accéder à une nourriture suffisante et saine. Enfin, nous mettrons en place une Sécurité sociale de l’alimentation en expérimentant une garantie universelle d’accès à des aliments choisis et en soutenant les différentes expérimentations locales et communales afin de garantir le droit à l’alimentation. Faire de la restauration collective un levier pour une alimentation saine et durable ainsi qu’un outil de planification pour une agriculture résiliente et territorialisée. La France insoumise s’engage à ce que l’alimentation dans la restauration collective et scolaire devienne 100 % biologique et locale, à diversifier les sources de protéines en augmentant la part des protéines végétales et à garantir l’accès à une option végétarienne quotidienne. Pour la cantine scolaire, nous prévoyons qu’elle soit gratuite afin de garantir son accessibilité à tous les enfants. Protéger les consommateurs, et en priorité les enfants, en rendant le Nutri-Score obligatoire et en interdisant la publicité et le marketing des produits alimentaires les plus nocifs pour la santé et l’environnement. Nous souhaitons rendre le Nutri-Score obligatoire pour en finir avec la désinformation de la grande distribution, interdire la publicité des aliments les plus nocifs sur tous les supports (radiophon",
+      "claim": "Réponse de la France insoumise au manifeste pour garantir le droit à l’alimentation",
+      "publishedAt": "2026-11-30T08:41:37.000Z",
+      "collectedAt": "2026-11-30T16:27:54.964Z",
+      "speaker": "candidat"
+    },
     {
       "id": "bluesky-3n3d2yykrgk2g",
       "candidateId": "melenchon",
@@ -988,6 +1001,24 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-a8e5ec741d0f569f",
+      "title": "Où en sont les affaires concernant Nicolas Sarkozy ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/11/30/ou-en-sont-les-affaires-concernant-nicolas-sarkozy_6071603_4355771.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-11-30T14:40:41.000Z",
+      "collectedAt": "2026-11-30T16:28:28.436Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-5e42eec036c047fd",
+      "title": "Ce qu’il faut retenir de l’actualité du week-end des 28 et 29 novembre",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/11/29/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-28-et-29-novembre_6816368_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-11-29T16:56:56.000Z",
+      "collectedAt": "2026-11-30T16:28:28.436Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-b272436d9b7f13bb",
       "title": "Comment les mots de l’extrême droite ont contaminé peu à peu le reste de l’échiquier politique",
@@ -3749,26 +3780,6 @@
       "likelyCandidates": [
         "villepin"
       ]
-    },
-    {
-      "id": "veille-decodeurs-1c01ffecf2ca3782",
-      "title": "Présidentielle 2027 : Raphaël Glucksmann se pose en figure de la « révolution écologique » à gauche",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/03/presidentielle-2027-raphael-glucksmann-se-pose-en-figure-de-la-revolution-ecologique-a-gauche_6765180_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-03T15:33:56.000Z",
-      "collectedAt": "2026-09-04T21:03:37.955Z",
-      "likelyCandidates": [
-        "glucksmann"
-      ]
-    },
-    {
-      "id": "veille-checknews-ad90223cf041508e",
-      "title": "Palestine : le secrétaire général des Nations unies a-t-il vraiment déclaré que Francesca Albanese était «hors de contrôle»  ?",
-      "url": "https://www.liberation.fr/checknews/palestine-le-secretaire-general-des-nations-unies-a-t-il-vraiment-declare-que-francesca-albanese-etait-hors-de-controle-20260902_U7POTRZTNFCSLJ7PDUCPK7YWW4/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-02T15:14:41.000Z",
-      "collectedAt": "2026-09-04T21:03:40.069Z",
-      "likelyCandidates": []
     }
   ]
 }
