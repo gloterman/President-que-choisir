@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-11-30T16:28:30.580Z",
+  "generatedAt": "2026-12-01T23:22:58.189Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1001,6 +1001,69 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-02dfb8bdca7e4851",
+      "title": "Plus d'un million de fonctionnaires sont-ils vraiment pay&#xE9;s sous le Smic, comme l'affirment les syndicats ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/plus-d-un-million-de-fonctionnaires-sont-ils-vraiment-payes-sous-le-smic-comme-l-affirment-les-syndicats_8309991.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-01T20:24:26.000Z",
+      "collectedAt": "2026-12-01T23:22:57.240Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-199aa0b9cceed401",
+      "title": "Cryptographie : l’IA est-elle vraiment sur le point de «casser Internet» ?",
+      "url": "https://www.liberation.fr/checknews/cryptographie-lia-est-elle-vraiment-sur-le-point-de-casser-internet-20261201_4YLXWUQNXBDVHM3VXUJ42JL7GE/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-01T18:32:56.000Z",
+      "collectedAt": "2026-12-01T23:22:58.183Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-156618c7f277e9fa",
+      "title": "Est-il possible de «citer un seul propos d’extrême droite tenu sur CNews», comme le demande Eric Naulleau ?",
+      "url": "https://www.liberation.fr/checknews/est-il-possible-de-citer-un-seul-propos-dextreme-droite-tenu-sur-cnews-comme-le-demande-eric-naulleau-20261201_OIFK52CI7VE2VOANBY66GMTVWI/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-01T15:48:00.000Z",
+      "collectedAt": "2026-12-01T23:22:58.183Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-e0399e8c7d72dc66",
+      "title": "« Dubaï Papers » : le Parquet national financier requiert six ans de prison ferme avec mandat de dépôt différé contre Henri de Croÿ",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/dubai-papers-le-parquet-national-financier-requiert-six-ans-de-prison-ferme-avec-mandat-de-depot-differe-contre-henri-de-croy_6817191_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-01T11:50:37.000Z",
+      "collectedAt": "2026-12-01T23:22:56.100Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-858b10a1e613a11f",
+      "title": "Où en est l’épidémie du sida en France ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/ou-en-est-l-epidemie-du-sida-en-france_6816982_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-01T04:30:20.000Z",
+      "collectedAt": "2026-12-01T23:22:56.100Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-a25afb08ed3b8de4",
+      "title": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-01T04:15:01.000Z",
+      "collectedAt": "2026-12-01T23:22:56.100Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-22d045dda9693370",
+      "title": "Le \"Canon fran&#xE7;ais\" est-il un banquet politique, comme l'affirme La France insoumise ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/le-canon-francais-est-il-un-banquet-politique-comme-l-affirme-la-france-insoumise_8307474.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-11-30T19:30:25.000Z",
+      "collectedAt": "2026-12-01T23:22:57.240Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-a8e5ec741d0f569f",
       "title": "Où en sont les affaires concernant Nicolas Sarkozy ?",
@@ -3708,78 +3771,6 @@
       "publishedAt": "2026-09-07T13:44:38.000Z",
       "collectedAt": "2026-09-08T09:17:49.952Z",
       "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-6fd860d11fc449f3",
-      "title": "Ce qu’il faut retenir de l’actualité du week-end des 5 et 6 septembre",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/06/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-5-et-6-septembre_6767423_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-06T16:24:42.000Z",
-      "collectedAt": "2026-09-07T09:53:28.914Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-589624ed1a107857",
-      "title": "Présidentielle 2027 : pour Gabriel Attal et Edouard Philippe, le poids d’un bilan écologique contrasté",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/05/presidentielle-2027-pour-gabriel-attal-et-edouard-philippe-le-poids-d-un-bilan-ecologique-contraste_6766350_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-05T14:00:04.000Z",
-      "collectedAt": "2026-09-06T09:09:05.464Z",
-      "likelyCandidates": [
-        "attal",
-        "philippe"
-      ]
-    },
-    {
-      "id": "veille-decodeurs-52552b70819cac44",
-      "title": "Présidentielle 2027 : pour Jean-Luc Mélenchon, la transition écologique passe par une forte reprise en main de l’Etat",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/04/presidentielle-2027-pour-jean-luc-melenchon-la-transition-ecologique-passe-par-une-forte-reprise-en-main-de-l-etat_6765784_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-04T11:56:45.000Z",
-      "collectedAt": "2026-09-04T21:03:37.954Z",
-      "likelyCandidates": [
-        "melenchon"
-      ]
-    },
-    {
-      "id": "veille-decodeurs-3c770fb3bc928de8",
-      "title": "Gabriel Attal arrange son bilan budgétaire de 2024 en ce début de campagne présidentielle",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/04/gabriel-attal-arrange-son-bilan-budgetaire-de-2024-en-ce-debut-de-campagne-presidentielle_6765760_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-04T09:30:00.000Z",
-      "collectedAt": "2026-09-04T21:03:37.955Z",
-      "likelyCandidates": [
-        "attal"
-      ]
-    },
-    {
-      "id": "veille-vrai-ou-faux-0434489a1ddbb874",
-      "title": "VRAI OU FAUX. Une entreprise doit-elle d&#xE9;bourser \"483&#xA0;euros\" pour augmenter de \"100&#xA0;euros net\" le salaire d'un employ&#xE9; pay&#xE9; au smic, comme l'affirme le PDG de Coop&#xE9;rative&#xA0;U&#xA0;?",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-une-entreprise-doit-elle-debourser-483-euros-pour-augmenter-de-100-euros-net-le-salaire-d-un-employe-paye-au-smic-comme-l-affirme-le-pdg-de-cooperative-u_8173814.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-04T03:54:44.000Z",
-      "collectedAt": "2026-09-04T21:03:39.325Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-1b0c5a0a47c6d5d4",
-      "title": "Que sait-on des sabotages ayant visé des installations électriques en Allemagne ?",
-      "url": "https://www.liberation.fr/checknews/que-sait-on-des-sabotages-ayant-vise-des-installations-electriques-en-allemagne-20260903_AY7PCD42FBC6TH26WK7VDUKBGI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-03T18:28:03.000Z",
-      "collectedAt": "2026-09-04T21:03:40.069Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-df54a16fabcb1452",
-      "title": "«Petite culotte de chou broutée par des lapins» : mais d’où vient l’expression sortie par Dominique de Villepin ?",
-      "url": "https://www.liberation.fr/checknews/petite-culotte-de-chou-broutee-par-des-lapins-mais-dou-vient-lexpression-sortie-par-dominique-de-villepin-20260903_IW4ZIGNGSJDNJKSSA4D7MOFB6E/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-03T17:01:25.000Z",
-      "collectedAt": "2026-09-04T21:03:40.069Z",
-      "likelyCandidates": [
-        "villepin"
-      ]
     }
   ]
 }
