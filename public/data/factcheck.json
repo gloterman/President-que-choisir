@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-01T23:22:58.189Z",
+  "generatedAt": "2026-12-03T04:30:55.496Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,18 @@
     }
   ],
   "quotes": [
+    {
+      "id": "bluesky-3n3p5doud2225",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n3p5doud2225",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n3p5doud2225",
+      "text": "Marine Le Pen le dit vraiment très clairement : elle n'a pas seulement abandonné la retraite à 60 ans, mais aussi à 62 ans. Elle parle désormais de retraite à 65 ans ! Ce qu'elle propose : aller plus loin dans le moins-disant que ce qu'a fait Macron.",
+      "claim": "Marine Le Pen le dit vraiment très clairement : elle n'a pas seulement abandonné la retraite à 60 ans, mais aussi à 62 ans. Elle parle désormais de retraite à 65 ans ! Ce qu'elle propose : aller plus loin dans le moins-disant que ce qu'a fait Macron.",
+      "publishedAt": "2026-12-02T16:06:27.712Z",
+      "collectedAt": "2026-12-03T04:30:52.872Z"
+    },
     {
       "id": "site-9d9a6b2f924c9582",
       "candidateId": "melenchon",
@@ -1001,6 +1013,33 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-14a83df2b9c2be2b",
+      "title": "Pr&#xE9;sidentielle 2027 : les sondages de d&#xE9;cembre valent-ils quelque chose ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/presidentielle-2027-les-sondages-de-decembre-valent-ils-quelque-chose_8311623.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-02T19:24:25.000Z",
+      "collectedAt": "2026-12-03T04:30:54.728Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-1d30ea423b9b1161",
+      "title": "Comment se portent l’école, les élèves et les enseignants en France ? Les chiffres pour éclairer le débat",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/02/comment-se-porte-l-ecole-en-france-les-donnees-cles-pour-eclairer-le-debat_6817565_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-02T14:40:54.000Z",
+      "collectedAt": "2026-12-03T04:30:53.117Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-5e5d96c1dfdbbad9",
+      "title": "Qu’est-ce que le musée national du Patriarcat, cible de la droite et l’extrême droite depuis son ouverture à Paris ?",
+      "url": "https://www.liberation.fr/checknews/quest-ce-que-le-musee-national-du-patriarcat-cible-de-la-droite-et-lextreme-droite-depuis-son-ouverture-a-paris-20261202_VDUYV2QJOJE3BFBRTLJI6KHHXU/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-02T10:18:42.000Z",
+      "collectedAt": "2026-12-03T04:30:55.489Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-vrai-ou-faux-02dfb8bdca7e4851",
       "title": "Plus d'un million de fonctionnaires sont-ils vraiment pay&#xE9;s sous le Smic, comme l'affirment les syndicats ?",
@@ -3743,33 +3782,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-09-08T04:21:00.000Z",
       "collectedAt": "2026-09-08T09:17:51.189Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-754bd6e75bfb7a60",
-      "title": "VRAI OU FAUX. Sarah&#xA0;Knafo a-t-elle raison de d&#xE9;noncer dans son livre un \"casse du si&#xE8;cle\" orchestr&#xE9; par l'Etat au d&#xE9;triment des contribuables&#xA0;?",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-sarah-knafo-a-t-elle-raison-de-denoncer-dans-son-livre-un-casse-du-siecle-orchestre-par-l-etat-au-detriment-des-contribuables_8175293.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-08T03:56:31.000Z",
-      "collectedAt": "2026-09-08T09:17:50.598Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-76fc400a3a83e12a",
-      "title": "La France peut-elle gagner de l'argent gr&#xE2;ce &#xE0; sa propre dette ?",
-      "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/la-france-peut-elle-gagner-de-l-argent-grace-a-sa-propre-dette_8181416.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-07T15:45:30.000Z",
-      "collectedAt": "2026-09-08T09:17:50.598Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-a3fbd7d82addfcb8",
-      "title": "L’aide de la France à l’Ukraine, dont le RN veut « couper le robinet », représente une goutte d’eau dans les finances publiques françaises",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/07/l-aide-de-la-france-a-l-ukraine-dont-le-rn-veut-couper-le-robinet-represente-un-goutte-d-eau-dans-les-finances-publiques-francaises_6767948_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-07T13:44:38.000Z",
-      "collectedAt": "2026-09-08T09:17:49.952Z",
       "likelyCandidates": []
     }
   ]
