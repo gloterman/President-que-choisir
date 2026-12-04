@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-03T04:30:55.496Z",
+  "generatedAt": "2026-12-04T05:41:02.536Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1013,6 +1013,87 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-e2d3f41f0e08728f",
+      "title": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-04T05:00:42.000Z",
+      "collectedAt": "2026-12-04T05:41:00.646Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-c088b08b7d89f410",
+      "title": "Quel est l’impact écologique des data centers ? Comprendre en trois minutes",
+      "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/04/quel-est-l-impact-ecologique-des-data-centers-comprendre-en-trois-minutes_6818182_6176282.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-04T05:00:19.000Z",
+      "collectedAt": "2026-12-04T05:41:00.646Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-9d45c33722e97308",
+      "title": "Centres de données : enquête sur ces bombes à retardement écologiques",
+      "url": "https://www.lemonde.fr/podcasts/article/2026/12/04/centres-de-donnees-enquete-sur-ces-bombes-a-retardement-ecologiques_6818168_5463015.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-04T04:00:10.000Z",
+      "collectedAt": "2026-12-04T05:41:00.646Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-96c7a5cb75c54616",
+      "title": "Les entreprises fran&#xE7;aises sont-elles les plus tax&#xE9;es au monde, comme l'affirme le pr&#xE9;sident du Medef&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-comme-l-affirme-le-president-du-medef_8313231.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-03T19:22:58.000Z",
+      "collectedAt": "2026-12-04T05:41:01.858Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-b6e1bfc49a833720",
+      "title": "Ces nouveaux congés qui pourraient être accordés aux salariés, liés au climat, aux règles douloureuses ou à la perte d’un animal",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/ces-nouveaux-conges-qui-pourraient-etre-accordes-aux-salaries-lies-au-climat-aux-regles-douloureuses-ou-a-la-perte-d-un-animal_6817904_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-03T16:00:07.000Z",
+      "collectedAt": "2026-12-04T05:41:00.646Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-3be5d7a44bf30917",
+      "title": "Data centers : sept questions sur ces infrastructures qui se multiplient en France",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/data-centers-sept-questions-sur-ces-infrastructures-qui-se-multiplient-en-france_6817820_4355771.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-03T06:13:23.000Z",
+      "collectedAt": "2026-12-04T05:41:00.646Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-20aa9c1768a23d2d",
+      "title": "Explorez l’impact en eau, électricité et CO₂ des 2 900 data centers actuels ou futurs en Europe",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/explorez-l-impact-en-eau-electricite-et-c0-des-2-900-data-centers-actuels-ou-futurs-en-europe_6817818_4355771.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-03T06:12:57.000Z",
+      "collectedAt": "2026-12-04T05:41:00.646Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-7f100268b0a7e326",
+      "title": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-03T06:11:56.000Z",
+      "collectedAt": "2026-12-04T05:41:00.646Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-8864f30e0ce88877",
+      "title": "Sur CNews, Pascal Praud réécrit le jugement en appel de Sarkozy",
+      "url": "https://www.liberation.fr/checknews/sur-cnews-pascal-praud-reecrit-le-jugement-en-appel-de-sarkozy-20261203_FQ5UCJING5AJ7GSIHTKOO3NR3E/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-03T05:06:00.000Z",
+      "collectedAt": "2026-12-04T05:41:02.531Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-vrai-ou-faux-14a83df2b9c2be2b",
       "title": "Pr&#xE9;sidentielle 2027 : les sondages de d&#xE9;cembre valent-ils quelque chose ?",
@@ -3695,93 +3776,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-09-10T15:03:47.000Z",
       "collectedAt": "2026-09-11T09:18:39.079Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-e56597b9cb563df5",
-      "title": "25 ans du 11-Septembre : la guerre à Gaza ravive de vieilles théories du complot antisémites",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/10/25-ans-du-11-septembre-la-guerre-a-gaza-ravive-de-vieilles-theories-du-complot-antisemites_6769834_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-10T14:58:09.000Z",
-      "collectedAt": "2026-09-11T09:18:36.934Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-9dde16b82e5ce226",
-      "title": "Donald Trump et le 11-Septembre, 25 ans de souvenirs inventés",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/10/attentats-du-11-septembre-les-souvenirs-a-geometrie-variable-de-donald-trump_6769762_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-10T13:00:06.000Z",
-      "collectedAt": "2026-09-11T09:18:36.934Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-67764578952dbdb7",
-      "title": "A Paris, l’équipe de Gabriel Attal lance son opération «1 000 bistrots» dans une brasserie chic à 12 euros la pinte",
-      "url": "https://www.liberation.fr/checknews/a-paris-lequipe-de-gabriel-attal-lance-son-operation-1-000-bistrots-dans-une-brasserie-chic-a-12-euros-la-pinte-20260910_CRXY6JTHERAWXHYPAJVVGS57MM/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-10T10:33:13.000Z",
-      "collectedAt": "2026-09-11T09:18:39.079Z",
-      "likelyCandidates": [
-        "attal"
-      ]
-    },
-    {
-      "id": "veille-checknews-35f68595a44dd284",
-      "title": "«450 000 personnes à la charge du contribuable» : le calcul complètement bidon de Bardella sur l’immigration",
-      "url": "https://www.liberation.fr/checknews/450-000-personnes-a-la-charge-du-contribuable-le-calcul-completement-bidon-de-bardella-sur-limmigration-20260909_PE4Q2HQCPJCKVKVZHZBQA6NWIQ/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-09T16:52:50.000Z",
-      "collectedAt": "2026-09-10T09:19:46.576Z",
-      "likelyCandidates": [
-        "bardella"
-      ]
-    },
-    {
-      "id": "veille-decodeurs-538af883cbd64bb3",
-      "title": "Dans les coulisses d’une campagne israélienne pour contrer les boycotts universitaires en Europe",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/09/dans-les-coulisses-d-une-campagne-israelienne-pour-contrer-les-boycotts-universitaires-en-europe_6768897_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-09T12:10:20.000Z",
-      "collectedAt": "2026-09-10T09:19:42.576Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-5c078d0616460ca7",
-      "title": "Qu’est-ce que le BAPS, ce mouvement hindou qui a pu visiter la Tour Eiffel sans la présence d’employées femmes ?",
-      "url": "https://www.liberation.fr/checknews/quest-ce-que-le-baps-ce-mouvement-hindou-qui-a-pu-visiter-la-tour-eiffel-sans-la-presence-demployees-femmes-20260909_NQVN6XFRBNDF7MLIOH32UUFWBA/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-09T05:30:30.000Z",
-      "collectedAt": "2026-09-09T09:20:40.814Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-516b35126d6e661d",
-      "title": "VRAI OU FAUX. Gabriel Attal, candidat &#xE0; l'&#xE9;lection pr&#xE9;sidentielle 2027, a-t-il le droit de promouvoir sa candidature un verre d'alcool &#xE0; la main&#xA0;?",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-gabriel-attal-candidat-a-l-election-presidentielle-2027-a-t-il-le-droit-de-promouvoir-sa-candidature-un-verre-d-alcool-a-la-main_8182991.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-09T04:03:28.000Z",
-      "collectedAt": "2026-09-09T09:20:40.121Z",
-      "likelyCandidates": [
-        "attal"
-      ]
-    },
-    {
-      "id": "veille-vrai-ou-faux-1464ec0b7c5f034d",
-      "title": "VRAI OU FAUX. Le \"Nobel\" d'&#xE9;conomie est-il un \"soi-disant\" prix Nobel, comme le juge Jean-Luc M&#xE9;lenchon&#xA0;?",
-      "url": "https://www.franceinfo.fr/monde/prix-nobel/vrai-ou-faux-le-nobel-d-economie-est-il-un-soi-disant-prix-nobel-comme-le-juge-jean-luc-melenchon_8182844.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-09T04:00:53.000Z",
-      "collectedAt": "2026-09-09T09:20:40.121Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-d2693c8a0331411a",
-      "title": "Allemagne : pourquoi le parti AfD est-il régulièrement qualifié de «néonazi» ?",
-      "url": "https://www.liberation.fr/checknews/allemagne-pourquoi-le-parti-afd-est-il-regulierement-qualifie-de-neonazi-20260908_UIGPVXMYFJASBOEC2RCTTUSBEI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-08T04:21:00.000Z",
-      "collectedAt": "2026-09-08T09:17:51.189Z",
       "likelyCandidates": []
     }
   ]
