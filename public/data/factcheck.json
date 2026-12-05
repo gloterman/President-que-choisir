@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-04T05:41:02.536Z",
+  "generatedAt": "2026-12-05T13:57:53.082Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,19 @@
     }
   ],
   "quotes": [
+    {
+      "id": "site-1a3026049cf0eb73",
+      "candidateId": "tondelier",
+      "platform": "site-officiel",
+      "account": "lesecologistes.fr",
+      "postId": "1a3026049cf0eb73",
+      "url": "https://lesecologistes.fr/posts/2Cy1rbtzJZIIcZnKdOOwBp/record-historique-4-victoires-en-une-journee-a-l-assemblee",
+      "text": "Record historique : 4 victoires en une journée à l'Assemblée ! — Record historique : 4 victoires en une journée à l'Assemblée !",
+      "claim": "Record historique : 4 victoires en une journée à l'Assemblée !",
+      "publishedAt": "2026-12-04T17:54:30.000Z",
+      "collectedAt": "2026-12-05T13:57:28.444Z",
+      "speaker": "parti"
+    },
     {
       "id": "bluesky-3n3p5doud2225",
       "candidateId": "melenchon",
@@ -1013,6 +1026,80 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-a38066149f3af0dc",
+      "title": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-05T12:00:05.000Z",
+      "collectedAt": "2026-12-05T13:57:50.513Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-bd4bbfcf8995852c",
+      "title": "Absences de preuves, utilisation de l’IA : Anne-Isabelle Tollet a-t-elle bidonné son livre sur son marathon en Corée du Nord ?",
+      "url": "https://www.liberation.fr/checknews/absences-de-preuves-utilisation-de-lia-anne-isabelle-tollet-a-t-elle-bidonne-son-livre-sur-son-marathon-en-coree-du-nord-20261205_ESX2BG7NFZFMNF3AJQXFOB4EK4/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-05T07:00:00.000Z",
+      "collectedAt": "2026-12-05T13:57:53.074Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-dd886a37f673d447",
+      "title": "Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-05T05:08:54.000Z",
+      "collectedAt": "2026-12-05T13:57:50.513Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-51eca97e556e8761",
+      "title": "Désindexation, abattement fiscal : David Lisnard a-t-il discrètement amendé, sur son site, son programme pour les retraités ?",
+      "url": "https://www.liberation.fr/checknews/desindexation-abattement-fiscal-david-lisnard-a-t-il-discretement-amende-son-programme-pour-les-retraites-20261204_V5KEWNKJYBH3NG3HXDL2JTDLXM/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-04T16:37:17.000Z",
+      "collectedAt": "2026-12-05T13:57:53.074Z",
+      "likelyCandidates": [
+        "lisnard"
+      ]
+    },
+    {
+      "id": "veille-checknews-cca0cd718b5ba54f",
+      "title": "«Une intifada française», ou comment un docu d’i24News prétend démontrer une infiltration islamiste du mouvement lycéen",
+      "url": "https://www.liberation.fr/checknews/une-intifada-francaise-comment-un-docu-di24news-pretend-demontrer-une-infiltration-islamiste-dans-le-mouvement-lyceen-20261204_LC3T2IGZSRG2DFPI2RMDKXZ2GQ/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-04T15:18:10.000Z",
+      "collectedAt": "2026-12-05T13:57:53.075Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-df1c09c857987d0b",
+      "title": "Quel est l’impact écologique des data centers ? Comprendre en trois minutes",
+      "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/04/quel-est-l-impact-ecologique-des-data-centers-comprendre-en-trois-minutes_6818182_6176283.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-04T13:23:11.000Z",
+      "collectedAt": "2026-12-05T13:57:50.513Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-774d1a4559649bcf",
+      "title": "IA : l’indispensable débat sur l’implantation des data centers",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/04/ia-l-indispensable-debat-sur-l-implantation-des-data-centers_6818216_3232.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-04T10:30:07.000Z",
+      "collectedAt": "2026-12-05T13:57:50.513Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-b1b576ee535cf78b",
+      "title": "Où se cachent les vieux serveurs des data centers pour mourir ? Plongée dans leur fin de vie, du recyclage à l’incinérateur",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-04T07:00:07.000Z",
+      "collectedAt": "2026-12-05T13:57:50.513Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-e2d3f41f0e08728f",
       "title": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
@@ -3702,80 +3789,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-09-13T04:15:06.000Z",
       "collectedAt": "2026-09-13T09:55:41.606Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-ebae7b44d6b5f8f0",
-      "title": "Arabie Saoudite : des images satellites révèlent l’attaque contre l’oléoduc permettant de contourner le détroit d’Ormuz",
-      "url": "https://www.liberation.fr/checknews/arabie-saoudite-des-images-satellites-revelent-lattaque-contre-loleoduc-permettant-de-contourner-le-detroit-dormuz-20260912_LWOJI4BSRVBTFAJYAGEACIRBIY/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-12T10:19:30.000Z",
-      "collectedAt": "2026-09-13T09:55:43.862Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-64ff217542926a27",
-      "title": "Le réchauffement climatique rendra-t-il les orages plus dangereux ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/12/le-rechauffement-climatique-rendra-t-il-les-orages-plus-dangereux_6771159_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-12T07:30:08.000Z",
-      "collectedAt": "2026-09-12T08:58:21.198Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-efceef0604c2f63e",
-      "title": "Incendie en Gironde : l’expérimentation de l’A400M a-t-elle cloué au sol d’autres bombardiers d’eau ?",
-      "url": "https://www.liberation.fr/checknews/incendie-en-gironde-lexperimentation-de-la400m-a-t-elle-cloue-au-sol-dautres-bombardiers-deau-20260911_Z7LIBRC4BJDJ7HDXGHOZTATWDU/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-11T19:42:00.000Z",
-      "collectedAt": "2026-09-12T08:58:23.429Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-8fbffd4b1a1a1eba",
-      "title": "La leader d’extrême droite Alice Weidel face au chancelier Friedrich Merz : « Le Monde » décrypte deux discours antagonistes sur l’avenir de l’Allemagne",
-      "url": "https://www.lemonde.fr/international/article/2026/09/11/la-leader-d-extreme-droite-alice-weidel-face-au-chancelier-friedrich-merz-le-monde-decrypte-deux-discours-antagonistes-sur-l-avenir-de-l-allemagne_6770629_3210.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-11T18:00:01.000Z",
-      "collectedAt": "2026-09-12T08:58:21.198Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-9c0df401d6e60265",
-      "title": "Non, Edouard Philippe n’a pas proposé de reporter à septembre la prise de fonction du prochain président pour se reposer",
-      "url": "https://www.liberation.fr/checknews/non-edouard-philippe-na-pas-propose-de-reporter-a-septembre-la-prise-de-fonction-du-prochain-president-pour-se-reposer-20260911_QSRQ3FMJRZGPTJXLW6VWC436CU/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-11T06:22:35.000Z",
-      "collectedAt": "2026-09-11T09:18:39.079Z",
-      "likelyCandidates": [
-        "philippe"
-      ]
-    },
-    {
-      "id": "veille-decodeurs-aa3d5d35dca3e919",
-      "title": "11-Septembre : les huit principales théories du complot décortiquées",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/11/11-septembre-les-huit-principales-theories-du-complot-decortiquees_6094267_4355771.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-11T03:00:11.000Z",
-      "collectedAt": "2026-09-11T09:18:36.934Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-11d1dee33efc1bbb",
-      "title": "Un drone russe a-t-il vraiment failli percuter l’avion de Zelensky en Moldavie ?",
-      "url": "https://www.liberation.fr/checknews/un-drone-russe-a-t-il-vraiment-failli-percuter-lavion-de-zelensky-en-moldavie-20260910_OFRLIIHYG5DSNBXFKTRBNTI6BQ/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-10T19:14:22.000Z",
-      "collectedAt": "2026-09-11T09:18:39.079Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-361956fc7ff1e93d",
-      "title": "Les cures thermales ont-elles un intérêt médical «prouvé», comme l’avance Carole Delga ?",
-      "url": "https://www.liberation.fr/checknews/les-cures-thermales-ont-elles-un-interet-medical-prouve-comme-lavance-carole-delga-20260910_DO37K4RNCJCYJLFRN5CM4SKIGI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-10T15:03:47.000Z",
-      "collectedAt": "2026-09-11T09:18:39.079Z",
       "likelyCandidates": []
     }
   ]
