@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-05T13:57:53.082Z",
+  "generatedAt": "2026-12-06T14:07:21.945Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,18 @@
     }
   ],
   "quotes": [
+    {
+      "id": "bluesky-3n3wvk2sbqs22",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n3wvk2sbqs22",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n3wvk2sbqs22",
+      "text": "Près de 10 000 personnes sur place, plus de 46 000 à suivre en direct et près de 700 000 vues pour notre grand meeting au Havre !\n\nMerci à toutes et tous ! La victoire est à notre portée !",
+      "claim": "Près de 10 000 personnes sur place, plus de 46 000 à suivre en direct et près de 700 000 vues pour notre grand meeting au Havre !\n\nMerci à toutes et tous ! La victoire est à notre portée !",
+      "publishedAt": "2026-12-05T18:08:09.525Z",
+      "collectedAt": "2026-12-06T14:07:19.255Z"
+    },
     {
       "id": "site-1a3026049cf0eb73",
       "candidateId": "tondelier",
@@ -1026,6 +1038,15 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-3541e6aa5ad545ed",
+      "title": "Sécurité numérique et IA : que faut-il retenir des alertes de la NSA ?",
+      "url": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-05T15:07:58.000Z",
+      "collectedAt": "2026-12-06T14:07:21.938Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-a38066149f3af0dc",
       "title": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
@@ -3779,15 +3800,6 @@
       "url": "https://www.lemonde.fr/argent/article/2026/09/13/titiou-lecoq-autrice-du-couple-et-l-argent-longtemps-le-feminisme-francais-a-eu-un-probleme-avec-l-economie_6772196_1657007.html",
       "publisher": "Le Monde",
       "publishedAt": "2026-09-13T04:30:03.000Z",
-      "collectedAt": "2026-09-13T09:55:41.606Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-520cdfc0eeec6869",
-      "title": "Pourquoi la capacité d’absorption de carbone des forêts françaises diminue, alors que leur surface augmente ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/13/pourquoi-la-capacite-d-absorption-de-carbone-des-forets-francaises-diminue-alors-que-leur-surface-augmente_6772194_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-13T04:15:06.000Z",
       "collectedAt": "2026-09-13T09:55:41.606Z",
       "likelyCandidates": []
     }
