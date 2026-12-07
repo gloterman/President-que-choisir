@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-06T14:07:21.945Z",
+  "generatedAt": "2026-12-07T16:34:41.087Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1038,6 +1038,42 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-c2f84e8837af936b",
+      "title": "Qui est Michel Bosio, l’homme qui a giflé Vincent Bolloré ?",
+      "url": "https://www.liberation.fr/checknews/qui-est-michel-bosio-lhomme-qui-a-gifle-vincent-bollore-20261207_AO6I7QIKMJD43CMYHNFOLD4WKU/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-07T15:30:13.000Z",
+      "collectedAt": "2026-12-07T16:34:41.081Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-c9231598a90970a6",
+      "title": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-07T05:30:07.000Z",
+      "collectedAt": "2026-12-07T16:34:38.357Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-4bf86e457424c911",
+      "title": "Mobilisation contre le Canon français à Vannes : au moins un manifestant a été blessé, contrairement aux annonces du préfet",
+      "url": "https://www.liberation.fr/checknews/mobilisation-contre-le-canon-francais-a-vannes-au-moins-un-manifestant-a-ete-blesse-contrairement-aux-annonces-du-prefet-20261206_SLAJAVTL2RA63AX37WRKIFJXU4/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-06T19:10:19.000Z",
+      "collectedAt": "2026-12-07T16:34:41.081Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-9a7779ff6a035984",
+      "title": "Ce qu’il faut retenir de l’actualité du week-end des 5 et 6 décembre",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/06/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-5-et-6-decembre_6818853_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-06T18:36:55.000Z",
+      "collectedAt": "2026-12-07T16:34:38.357Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-checknews-3541e6aa5ad545ed",
       "title": "Sécurité numérique et IA : que faut-il retenir des alertes de la NSA ?",
@@ -3763,44 +3799,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-09-14T22:01:13.000Z",
       "collectedAt": "2026-09-15T09:44:26.357Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-f3310f2ebe6c56bf",
-      "title": "Est-il vrai que «70 % des Français sont éligibles au parc social», mais «seulement 11 % en bénéficient», comme le dit Marine Le Pen ?",
-      "url": "https://www.liberation.fr/checknews/est-il-vrai-que-70-des-francais-sont-eligibles-au-parc-social-mais-seulement-11-en-beneficient-comme-le-dit-marine-le-pen-20260914_SXW5FDHVGFEAFBZA5BO5J34LJU/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-14T17:52:16.000Z",
-      "collectedAt": "2026-09-15T09:44:29.793Z",
-      "likelyCandidates": [
-        "lepen"
-      ]
-    },
-    {
-      "id": "veille-decodeurs-261d457a71b1b7ac",
-      "title": "Présidentielle 2027 : comment savoir si un sondage est fiable ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/14/election-presidentielle-2027-comment-savoir-si-un-sondage-est-fiable_6773499_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-14T06:30:48.000Z",
-      "collectedAt": "2026-09-14T10:15:17.881Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-a54efda3e3fa7552",
-      "title": "Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 septembre",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-septembre_6772910_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-13T16:45:21.000Z",
-      "collectedAt": "2026-09-14T10:15:17.882Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-ea981888123c840e",
-      "title": "Titiou Lecoq, autrice du « Couple et l’argent » : « Longtemps, le féminisme français a eu un problème avec l’économie »",
-      "url": "https://www.lemonde.fr/argent/article/2026/09/13/titiou-lecoq-autrice-du-couple-et-l-argent-longtemps-le-feminisme-francais-a-eu-un-probleme-avec-l-economie_6772196_1657007.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-13T04:30:03.000Z",
-      "collectedAt": "2026-09-13T09:55:41.606Z",
       "likelyCandidates": []
     }
   ]
