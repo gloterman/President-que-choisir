@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-08T16:08:38.739Z",
+  "generatedAt": "2026-12-09T18:38:29.969Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -12,7 +12,7 @@
       "candidateId": "roussel",
       "platform": "site-officiel",
       "account": "https://www.pcf.fr/",
-      "error": "aucun flux : accueil 403, aucun flux déclaré"
+      "error": "aucun flux : accueil lu, aucun flux déclaré"
     },
     {
       "candidateId": "tondelier",
@@ -76,6 +76,19 @@
     }
   ],
   "quotes": [
+    {
+      "id": "site-ff8fbb8a2b822ac7",
+      "candidateId": "tondelier",
+      "platform": "site-officiel",
+      "account": "lesecologistes.fr",
+      "postId": "ff8fbb8a2b822ac7",
+      "url": "https://lesecologistes.fr/posts/2J5lTeQuBnwePX4MoyLAWg/nucleaire-huit-reacteurs-de-plus-pour-noel-payables-en-plusieurs-fois-jusqu-en-2090",
+      "text": "Nucléaire : huit réacteurs de plus pour Noël, payables en plusieurs fois jusqu’en 2090 — Nucléaire : huit réacteurs de plus pour Noël, payables en plusieurs fois jusqu’en 2090",
+      "claim": "Nucléaire : huit réacteurs de plus pour Noël, payables en plusieurs fois jusqu’en 2090",
+      "publishedAt": "2026-12-08T18:14:36.000Z",
+      "collectedAt": "2026-12-09T18:38:07.845Z",
+      "speaker": "parti"
+    },
     {
       "id": "bluesky-3n3wvk2sbqs22",
       "candidateId": "melenchon",
@@ -1038,6 +1051,80 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-8e0f9dd66d9ae169",
+      "title": "Pr&#xE9;sidentielle&#xA0;: comment Radio France enqu&#xEA;te sur les ing&#xE9;rences &#xE9;trang&#xE8;res sans donner de visibilit&#xE9; aux infox",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/presidentielle-comment-franceinfo-enquete-sur-les-ingerences-etrangeres-sans-donner-de-visibilite-aux-infox_8322009.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-09T17:05:07.000Z",
+      "collectedAt": "2026-12-09T18:38:28.440Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-d4b2eeec0122062e",
+      "title": "Rumeurs d’«attentat d’extrême droite» : que sait-on de l’explosion qui a tué un jeune Britannique le 4 décembre à Marseille ?",
+      "url": "https://www.liberation.fr/checknews/rumeurs-dattentat-dextreme-droite-que-sait-on-de-lexplosion-qui-a-tue-un-jeune-britannique-le-4-decembre-a-marseille-20261209_242FDP557ZFMBDAF5UGUGGAS6M/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-09T14:58:14.000Z",
+      "collectedAt": "2026-12-09T18:38:29.963Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-570e454901dfc1b5",
+      "title": "Des candidats &#xE0; la pr&#xE9;sidentielle cibl&#xE9;s par une campagne de d&#xE9;sinformation russe sur leur soutien &#xE0; l'Ukraine, selon une &#xE9;tude",
+      "url": "https://www.franceinfo.fr/elections/des-candidats-a-la-presidentielle-cibles-par-une-campagne-de-desinformation-russe-sur-leur-soutien-a-l-ukraine-selon-une-etude_8320119.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-09T14:00:02.000Z",
+      "collectedAt": "2026-12-09T18:38:28.440Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-cc176b4adbac5e54",
+      "title": "Lecteurs du « Monde » : romans, films, jeux vidéo… votez pour vos œuvres préférées de 2026",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/lecteurs-du-monde-romans-films-jeux-video-votez-pour-vos-uvres-preferees-de-2026_6819785_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-09T12:38:42.000Z",
+      "collectedAt": "2026-12-09T18:38:27.836Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-11a3eae882e62521",
+      "title": "Evasion fiscale : la France peut-elle instaurer un impôt universel, comme le propose Jean-Luc Mélenchon ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-09T05:30:17.000Z",
+      "collectedAt": "2026-12-09T18:38:27.836Z",
+      "likelyCandidates": [
+        "melenchon"
+      ]
+    },
+    {
+      "id": "veille-vrai-ou-faux-083d8c4cc1052467",
+      "title": "\"Des millions\" de nouveaux pauvres sous Emmanuel Macron ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/des-millions-de-nouveaux-pauvres-sous-emmanuel-macron_8320653.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-08T19:33:18.000Z",
+      "collectedAt": "2026-12-09T18:38:28.440Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-f888a0432c9fe340",
+      "title": "Le gouvernement Lecornu peut-il résister à la censure après avoir déclenché l’article 49.3 sur le budget de la « Sécu » ? Explorez les différents scénarios avec notre simulateur",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-08T17:59:54.000Z",
+      "collectedAt": "2026-12-09T18:38:27.836Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-d2fd247e4aee583f",
+      "title": "Comment fonctionne l’article 49.3, déclenché par Sébastien Lecornu pour faire passer le budget 2027 de la « Sécu » ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/comment-fonctionne-l-article-49-3-declenche-par-sebastien-lecornu-pour-faire-passer-le-budget-2027-de-la-secu_6663236_4355771.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-08T17:04:09.000Z",
+      "collectedAt": "2026-12-09T18:38:27.836Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-18d0c679454f9b4e",
       "title": "Taxer les riches les fait-il vraiment fuir à l’étranger ?",
@@ -3722,86 +3809,6 @@
       "likelyCandidates": [
         "retailleau"
       ]
-    },
-    {
-      "id": "veille-checknews-64bee7df01dd66a3",
-      "title": "Procès Rima Hassan : pourquoi la Licra était-elle convoquée comme «victime» avec Némésis ?",
-      "url": "https://www.liberation.fr/checknews/proces-rima-hassan-pourquoi-la-licra-etait-elle-convoquee-comme-victime-avec-nemesis-20260917_C4TP5T6QHJD3RD52CFWY6746T4/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-17T16:01:15.000Z",
-      "collectedAt": "2026-09-18T09:20:08.651Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-fdaf5711b6f45cb5",
-      "title": "Geler une partie de la dette : le projet de Jean-Luc Mélenchon est-il faisable et quel serait son intérêt économique ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/17/geler-une-partie-de-la-dette-le-projet-de-jean-luc-melenchon-est-il-faisable-et-quel-serait-son-interet-economique_6776441_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-17T15:00:02.000Z",
-      "collectedAt": "2026-09-18T09:20:07.464Z",
-      "likelyCandidates": [
-        "melenchon"
-      ]
-    },
-    {
-      "id": "veille-checknews-02a9861a3604039c",
-      "title": "Téléconsultation médicale : peut-on vraiment griller la file d’attente en payant un supplément ?",
-      "url": "https://www.liberation.fr/checknews/teleconsultation-medicale-peut-on-vraiment-griller-la-file-dattente-en-payant-un-supplement-20260917_PWY6JPSWJZBQRMY7RHWGO5WCYY/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-17T12:43:32.000Z",
-      "collectedAt": "2026-09-18T09:20:08.651Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-6a10bf70fcaba375",
-      "title": "Les macronistes et la gauche viennent-ils de voter une hausse du carburant au Parlement européen, comme l’affirme Jordan Bardella ?",
-      "url": "https://www.liberation.fr/checknews/les-macronistes-et-la-gauche-viennent-ils-de-voter-une-hausse-du-carburant-au-parlement-europeen-comme-laffirme-jordan-bardella-20260917_QOCD7I2ZKZFDXKT7B4HJVDEHQI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-17T10:55:52.000Z",
-      "collectedAt": "2026-09-18T09:20:08.651Z",
-      "likelyCandidates": [
-        "bardella"
-      ]
-    },
-    {
-      "id": "veille-checknews-eccc697906d398d6",
-      "title": "«Le Casse du siècle» : retour sur les principales erreurs et manipulations de Sarah Knafo dans son «livre-enquête»",
-      "url": "https://www.liberation.fr/checknews/le-casse-du-siecle-retour-sur-les-principales-erreurs-et-manipulations-de-sarah-knafo-dans-son-livre-enquete-20260917_47SOENPHHFE5LLAZV3LV3AETU4/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-17T08:19:37.000Z",
-      "collectedAt": "2026-09-17T09:46:11.714Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-7ed9f042d05dad47",
-      "title": "D’où vient la citation de Charles de Gaulle utilisée par Marine Le Pen pour défendre la «priorité nationale» ?",
-      "url": "https://www.liberation.fr/checknews/dou-vient-la-citation-de-charles-de-gaulle-utilisee-par-marine-le-pen-pour-defendre-la-priorite-nationale-20260917_RGTEJVKKPNFLVANZRTNHNAW3TQ/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-17T04:53:00.000Z",
-      "collectedAt": "2026-09-17T09:46:11.714Z",
-      "likelyCandidates": [
-        "lepen"
-      ]
-    },
-    {
-      "id": "veille-vrai-ou-faux-23c0d91a97f05656",
-      "title": "VRAI OU FAUX. Est-il vrai que \"70% des Fran&#xE7;ais sont &#xE9;ligibles\" &#xE0; un logement du parc social et que \"seulement 11% d'entre eux en b&#xE9;n&#xE9;ficient\", comme l'affirme Marine Le Pen&#xA0;?",
-      "url": "https://www.franceinfo.fr/economie/vrai-ou-faux-est-il-vrai-que-70-des-francais-sont-eligibles-a-un-logement-du-parc-social-et-que-seulement-11-d-entre-eux-en-beneficient-comme-l-affirme-marine-le-pen_8195210.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-17T04:07:51.000Z",
-      "collectedAt": "2026-09-17T09:46:09.569Z",
-      "likelyCandidates": [
-        "lepen"
-      ]
-    },
-    {
-      "id": "veille-decodeurs-478af62b4c27b09c",
-      "title": "Comprendre la crise des finances publiques françaises en graphiques : dette, déficits et taux d’intérêt",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/16/dette-deficits-taux-d-interet-les-graphiques-pour-comprendre-la-crise-des-finances-publiques_6774888_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-16T04:00:20.000Z",
-      "collectedAt": "2026-09-16T09:37:57.013Z",
-      "likelyCandidates": []
     }
   ]
 }
