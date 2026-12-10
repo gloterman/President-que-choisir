@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-09T18:38:29.969Z",
+  "generatedAt": "2026-12-10T20:29:46.588Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -11,8 +11,8 @@
     {
       "candidateId": "roussel",
       "platform": "site-officiel",
-      "account": "https://www.pcf.fr/",
-      "error": "aucun flux : accueil lu, aucun flux déclaré"
+      "account": "www.pcf.fr",
+      "messagesExamined": 24
     },
     {
       "candidateId": "tondelier",
@@ -76,6 +76,19 @@
     }
   ],
   "quotes": [
+    {
+      "id": "site-78baa31a25d95af7",
+      "candidateId": "roussel",
+      "platform": "site-officiel",
+      "account": "www.pcf.fr",
+      "postId": "78baa31a25d95af7",
+      "url": "https://www.pcf.fr/posts/7N3AJegWrTZMn7lCVBtPpe/3-decembre-journee-internationale-des-personnes-handicapees-des-droits-a-defendre-encore-et-toujours",
+      "text": "3 décembre : Journée internationale des personnes handicapées, des droits à défendre encore et toujours — 3 décembre : Journée internationale des personnes handicapées, des droits à défendre encore et toujours",
+      "claim": "3 décembre : Journée internationale des personnes handicapées, des droits à défendre encore et toujours",
+      "publishedAt": "2026-12-09T12:14:00.000Z",
+      "collectedAt": "2026-12-10T20:29:20.608Z",
+      "speaker": "parti"
+    },
     {
       "id": "site-ff8fbb8a2b822ac7",
       "candidateId": "tondelier",
@@ -1051,6 +1064,53 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-cfd504fe5c728f4d",
+      "title": "La France poss&#xE8;de-t-elle le Code du travail le plus volumineux au monde&#xA0;?",
+      "url": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-10T19:52:19.000Z",
+      "collectedAt": "2026-12-10T20:29:46.294Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-99e8b6556a32da39",
+      "title": "L’état-major russe ment-il à Poutine sur la réalité du front en Ukraine ?",
+      "url": "https://www.liberation.fr/checknews/letat-major-russe-ment-il-a-poutine-sur-la-realite-du-front-en-ukraine-20261210_BVEKUWQ5EJALHLR42I2FC32XYA/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-10T16:55:09.000Z",
+      "collectedAt": "2026-12-10T20:29:46.583Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-0820489ba746d7db",
+      "title": "Droits de succession : l’Etat prend-il vraiment, le jour de votre mort, «la moitié de ce que vous avez construit», comme l’affirme Sarah Knafo ?",
+      "url": "https://www.liberation.fr/checknews/droits-de-succession-letat-prend-il-vraiment-le-jour-de-votre-mort-la-moitie-de-ce-que-vous-avez-construit-comme-laffirme-sarah-knafo-20261210_JQXG3TCFZ5B6DFI5DCALEXXCYQ/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-10T16:46:44.000Z",
+      "collectedAt": "2026-12-10T20:29:46.583Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-80b0e3f81d280e6a",
+      "title": "Suspicion de bots, vidéos IA et stratégie agressive : comment la «bulle David Lisnard» a gonflé en deux mois",
+      "url": "https://www.liberation.fr/checknews/suspicion-de-bots-videos-ia-et-strategie-agressive-comment-la-bulle-david-lisnard-a-gonfle-en-deux-mois-20261210_QVRBQVF5D5C2NA6LK4YL2BCUVA/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-10T09:43:46.000Z",
+      "collectedAt": "2026-12-10T20:29:46.583Z",
+      "likelyCandidates": [
+        "lisnard"
+      ]
+    },
+    {
+      "id": "veille-vrai-ou-faux-07608f16646d1f08",
+      "title": "Jean-Luc M&#xE9;lenchon : quel rapport aux m&#xE9;dias&#xA0;?",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-09T20:00:06.000Z",
+      "collectedAt": "2026-12-10T20:29:46.294Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-vrai-ou-faux-8e0f9dd66d9ae169",
       "title": "Pr&#xE9;sidentielle&#xA0;: comment Radio France enqu&#xEA;te sur les ing&#xE9;rences &#xE9;trang&#xE8;res sans donner de visibilit&#xE9; aux infox",
@@ -3762,53 +3822,6 @@
       "publishedAt": "2026-09-19T14:25:29.000Z",
       "collectedAt": "2026-09-20T09:33:36.760Z",
       "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-4ea746ff32946763",
-      "title": "Pourquoi les garçons lisent-ils moins et moins bien que les filles ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/19/pourquoi-les-garcons-lisent-ils-moins-et-moins-bien-que-les-filles_6777215_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-19T04:00:07.000Z",
-      "collectedAt": "2026-09-19T09:07:35.463Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-367c30b7ce71ee99",
-      "title": "Sur RMC Découverte, un documentaire montre un avion Rafale lâcher un missile nucléaire sur Tel-Aviv",
-      "url": "https://www.liberation.fr/checknews/sur-rmc-decouverte-un-documentaire-montre-un-avion-rafale-lacher-un-missile-nucleaire-sur-tel-aviv-20260918_IXY6AFCK25B7REJB322B3E57QQ/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-18T14:10:25.000Z",
-      "collectedAt": "2026-09-19T09:07:37.961Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-198db4fe537c577a",
-      "title": "«Band of connasses» : comment une entrepreneuse s’est-elle retrouvée à devoir 1 500 euros à l’homme qui l’a insultée sur LinkedIn ?",
-      "url": "https://www.liberation.fr/checknews/band-of-connasses-comment-une-entrepreneuse-sest-elle-retrouvee-a-devoir-1-500-euros-a-lhomme-qui-la-insultee-sur-linkedin-20260918_YWWQBAE6J5HPLPVMD3FMCSAJXI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-18T14:06:58.000Z",
-      "collectedAt": "2026-09-19T09:07:37.961Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-09ba1b648b89a6aa",
-      "title": "Qui sont les houthistes du Yémen ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/18/qui-sont-les-houthistes-du-yemen_6776739_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-18T04:30:16.000Z",
-      "collectedAt": "2026-09-18T09:20:07.464Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-5227385b2ff60e6a",
-      "title": "VRAI OU FAUX. Supprimer les certificats d'&#xE9;conomie d'&#xE9;nergie ferait-il r&#xE9;aliser une &#xE9;conomie de \"8,5&#xA0;euros par plein\" comme l'affirme Bruno Retailleau&#xA0;?",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-supprimer-les-certificats-d-economie-d-energie-ferait-il-realiser-une-economie-de-8-5-euros-par-plein-comme-l-affirme-bruno-retailleau_8195534.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-18T04:10:13.000Z",
-      "collectedAt": "2026-09-18T09:20:08.378Z",
-      "likelyCandidates": [
-        "retailleau"
-      ]
     }
   ]
 }
