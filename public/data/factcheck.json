@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-11T21:38:50.182Z",
+  "generatedAt": "2026-12-12T20:20:33.853Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,18 @@
     }
   ],
   "quotes": [
+    {
+      "id": "bluesky-3n4hkur44ys26",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n4hkur44ys26",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n4hkur44ys26",
+      "text": "J’ai lu dans le journal qu’Emmanuel Macron reconnaissait qu’il n’avait pas été à la hauteur à propos des Outre-mer.\n\nJe lui souhaite bonne chance pour sa tournée d'excuses !\n\n👉️ Retrouvez mon point presse d'arrivée en Martinique : youtu.be/qElkTczcPJ0",
+      "claim": "J’ai lu dans le journal qu’Emmanuel Macron reconnaissait qu’il n’avait pas été à la hauteur à propos des Outre-mer.\n\nJe lui souhaite bonne chance pour sa tournée d'excuses !\n\n👉️ Retrouvez mon point presse d'arrivée en Martinique : youtu.be/qElkTczcPJ0",
+      "publishedAt": "2026-12-12T09:12:32.855Z",
+      "collectedAt": "2026-12-12T20:20:30.770Z"
+    },
     {
       "id": "site-78baa31a25d95af7",
       "candidateId": "roussel",
@@ -1064,6 +1076,15 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-6df0fd381a1f5d94",
+      "title": "VRAI OU FAUX. Sur 100 euros d&#xE9;pens&#xE9;s en supermarch&#xE9;, reste-t-il vraiment \"deux euros\" de marge pour la grande distribution&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-sur-100-euros-depenses-en-supermarche-reste-t-il-vraiment-deux-euros-de-marge-pour-la-grande-distribution_8321922.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-12T06:01:01.000Z",
+      "collectedAt": "2026-12-12T20:20:32.889Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-8b9dff1d51eddabb",
       "title": "Accusé de viols, l’avocat Juan Branco obtient un non-lieu",
@@ -3811,15 +3832,6 @@
       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/21/ou-en-est-la-guerre-en-ukraine-suivez-l-evolution-des-combats-en-cartes-et-graphiques_6696338_4355771.html",
       "publisher": "Le Monde",
       "publishedAt": "2026-09-21T06:20:46.000Z",
-      "collectedAt": "2026-09-21T10:21:16.498Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-7c6daf864e10880f",
-      "title": "Carburant : la carte des prix de l’essence et du gazoil autour de chez vous",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/21/carburant-la-carte-des-prix-a-la-pompe-autour-de-chez-vous_6670140_4355771.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-21T05:49:46.000Z",
       "collectedAt": "2026-09-21T10:21:16.498Z",
       "likelyCandidates": []
     }
