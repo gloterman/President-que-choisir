@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T20:20:33.853Z",
+  "generatedAt": "2026-12-13T19:40:28.227Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,18 @@
     }
   ],
   "quotes": [
+    {
+      "id": "bluesky-3n4l2vdiqns2o",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n4l2vdiqns2o",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n4l2vdiqns2o",
+      "text": "🔴️ La vie moins chère est possible !\n\n👉️ youtu.be/mbixLv56gGs\n\nBon visionnage et n'hésitez pas à partager !",
+      "claim": "🔴️ La vie moins chère est possible !\n\n👉️ youtu.be/mbixLv56gGs\n\nBon visionnage et n'hésitez pas à partager !",
+      "publishedAt": "2026-12-13T18:37:11.227Z",
+      "collectedAt": "2026-12-13T19:40:25.219Z"
+    },
     {
       "id": "bluesky-3n4hkur44ys26",
       "candidateId": "melenchon",
@@ -1076,6 +1088,35 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-45d9a5f232e0515e",
+      "title": "Entre la préférence nationale et l’égalité des droits, une longue bataille qui jalonne l’histoire française",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/entre-la-preference-nationale-et-l-egalite-des-droits-une-longue-bataille-qui-jalonne-l-histoire-francaise_6821403_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-13T17:06:12.000Z",
+      "collectedAt": "2026-12-13T19:40:25.568Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-7cd231c64b271af3",
+      "title": "Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 décembre",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-13T16:53:32.000Z",
+      "collectedAt": "2026-12-13T19:40:25.568Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-063b810376e8d228",
+      "title": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-13T04:00:09.000Z",
+      "collectedAt": "2026-12-13T19:40:25.568Z",
+      "likelyCandidates": [
+        "lisnard"
+      ]
+    },
     {
       "id": "veille-vrai-ou-faux-6df0fd381a1f5d94",
       "title": "VRAI OU FAUX. Sur 100 euros d&#xE9;pens&#xE9;s en supermarch&#xE9;, reste-t-il vraiment \"deux euros\" de marge pour la grande distribution&#xA0;?",
@@ -3806,33 +3847,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-09-22T04:30:12.000Z",
       "collectedAt": "2026-09-22T09:35:33.791Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-ba0c9169e585ce88",
-      "title": "L’extrême droite progresse-t-elle vraiment partout en Europe ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/22/l-extreme-droite-progresse-t-elle-vraiment-partout-en-europe_6779789_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-22T04:00:23.000Z",
-      "collectedAt": "2026-09-22T09:35:33.791Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-a8f773c7ec3b94f3",
-      "title": "Le pédocriminel Joël Le Scouarnec sera-t-il «libérable» d’ici quatre ou cinq ans ?",
-      "url": "https://www.liberation.fr/checknews/le-pedocriminel-joel-le-scouarnec-sera-t-il-liberable-dici-quatre-ou-cinq-ans-20260921_EYKUPKHTHNGVLCNHORQKWICJUE/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-21T17:30:12.000Z",
-      "collectedAt": "2026-09-22T09:35:35.955Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-18107529131971cd",
-      "title": "Où en est la guerre en Ukraine ? Suivez l’évolution des combats en cartes et graphiques",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/21/ou-en-est-la-guerre-en-ukraine-suivez-l-evolution-des-combats-en-cartes-et-graphiques_6696338_4355771.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-21T06:20:46.000Z",
-      "collectedAt": "2026-09-21T10:21:16.498Z",
       "likelyCandidates": []
     }
   ]
