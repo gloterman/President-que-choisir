@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T19:40:28.227Z",
+  "generatedAt": "2026-12-14T21:54:48.909Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -77,6 +77,42 @@
   ],
   "quotes": [
     {
+      "id": "bluesky-3n4ngfkajac24",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n4ngfkajac24",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n4ngfkajac24",
+      "text": "J'accuse M. Lisnard de vouloir saccager la Sécurité sociale. \n\nNous proposons l'inverse. Nous ferons le 100 % Sécu. Les soins dentaires, les lunettes, tout sera pris en charge à 100 % par la Sécurité sociale. \n\nCela coûtera moins cher que les complémentaires santé actuelles.",
+      "claim": "J'accuse M. Lisnard de vouloir saccager la Sécurité sociale. \n\nNous proposons l'inverse. Nous ferons le 100 % Sécu. Les soins dentaires, les lunettes, tout sera pris en charge à 100 % par la Sécurité sociale. \n\nCela coûtera moins cher que les complémentaires santé actuelles.",
+      "publishedAt": "2026-12-14T17:08:25.806Z",
+      "collectedAt": "2026-12-14T21:54:47.719Z"
+    },
+    {
+      "id": "bluesky-3n4mvaqatp22d",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n4mvaqatp22d",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n4mvaqatp22d",
+      "text": "Vous êtiez plus de 3000 au meeting au Robert en Martinique ! Merci à toutes et tous pour votre mobilisation 🫶",
+      "claim": "Vous êtiez plus de 3000 au meeting au Robert en Martinique ! Merci à toutes et tous pour votre mobilisation 🫶",
+      "publishedAt": "2026-12-14T12:01:30.724Z",
+      "collectedAt": "2026-12-14T21:54:47.720Z"
+    },
+    {
+      "id": "bluesky-3n4mrj4bl2s2u",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n4mrj4bl2s2u",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n4mrj4bl2s2u",
+      "text": "Vous êtiez plus de 3000 au meeting au Robert en Martinique ! Incroyable, bravo ! \n\nEn avant vers la victoire !\n\n👉️ Retrouvez l'intégralité du meeting sur : youtu.be/xx7gmi4k5tg",
+      "claim": "Vous êtiez plus de 3000 au meeting au Robert en Martinique ! Incroyable, bravo ! \n\nEn avant vers la victoire !\n\n👉️ Retrouvez l'intégralité du meeting sur : youtu.be/xx7gmi4k5tg",
+      "publishedAt": "2026-12-14T10:54:36.797Z",
+      "collectedAt": "2026-12-14T21:54:47.720Z"
+    },
+    {
       "id": "bluesky-3n4l2vdiqns2o",
       "candidateId": "melenchon",
       "platform": "bluesky",
@@ -89,6 +125,19 @@
       "collectedAt": "2026-12-13T19:40:25.219Z"
     },
     {
+      "id": "site-180220cf0e9ff3ab",
+      "candidateId": "melenchon",
+      "platform": "site-officiel",
+      "account": "melenchon2027.fr",
+      "postId": "180220cf0e9ff3ab",
+      "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-defendre-un-sport-populaire/",
+      "text": "La France insoumise publie son plan pour défendre un sport populaire — Ce dimanche 13 décembre, à l’occasion du running insoumis en présence de plusieurs parlementaires insoumis et de Yohann Diniz, la France insoumise publie son plan pour défendre un sport populaire. Les plans thématiques détaillent les mesures du gouvernement insoumis dans chaque domaine de l&rsquo;action publique. Ils complètent L&rsquo;Avenir en commun, le livre-programme publié le vendredi 6 novembre 2026. Le sport est l’une des pratiques populaires les plus répandues du pays. Il reste malgré tout profondément marqué par les inégalités : 87 % des cadres déclarent une pratique sportive régulière, contre 57 % des ouvriers. À l’adolescence, près d’une fille sur deux arrête de faire du sport. Les Jeux olympiques de Paris devaient donner un nouvel élan au sport. Les coupes budgétaires des macronistes ont eu raison de cette promesse. Ce sont les clubs et les collectivités qui en paient le prix. Un quart d&rsquo;entre eux sont en difficulté financière et les infrastructures sont insuffisantes et vieillissantes. Nous prendrons une série de mesures d&rsquo;urgence pour redonner au sport les moyens dont il a été privé : • Lancer un grand plan national de rénovation et de construction des stades, piscines et gymnases, en priorité dans les collectivités les moins dotées • Augmenter le montant du pass Sport à 200 € et étendre son accès aux enfants de 3 à 18 ans et aux adultes à faibles revenus • Passer à 4h d’EPS par semaine et garantir l’apprentissage de la natation dès le plus jeune âge Au-delà de ces mesures, ce plan détaille comment nous construirons un sport populaire, démocratique et libéré de la marchandisation : • Interdire toute multipropriété dans le sport professionnel • Créer une chaîne de télévision du service public diffusée sur la TNT pour produire et diffuser des compétitions nationales, des sports peu médiatisés, des parasports, en respectant un principe d’égalité de représentation des genres • Démocratiser la gestion des fédérations afin d’assurer la souveraineté des licenciés et des clubs • Renforcer et rendre contraignant le plan national d’adaptation au changement climatique (seuils de forte chaleur, adaptation des calendriers des compétitions, conditions d’organisation des grands événements sportifs)",
+      "claim": "La France insoumise publie son plan pour défendre un sport populaire",
+      "publishedAt": "2026-12-13T09:00:00.000Z",
+      "collectedAt": "2026-12-14T21:54:18.548Z",
+      "speaker": "candidat"
+    },
+    {
       "id": "bluesky-3n4hkur44ys26",
       "candidateId": "melenchon",
       "platform": "bluesky",
@@ -99,6 +148,45 @@
       "claim": "J’ai lu dans le journal qu’Emmanuel Macron reconnaissait qu’il n’avait pas été à la hauteur à propos des Outre-mer.\n\nJe lui souhaite bonne chance pour sa tournée d'excuses !\n\n👉️ Retrouvez mon point presse d'arrivée en Martinique : youtu.be/qElkTczcPJ0",
       "publishedAt": "2026-12-12T09:12:32.855Z",
       "collectedAt": "2026-12-12T20:20:30.770Z"
+    },
+    {
+      "id": "site-cd2bb13387b5ad9d",
+      "candidateId": "melenchon",
+      "platform": "site-officiel",
+      "account": "melenchon2027.fr",
+      "postId": "cd2bb13387b5ad9d",
+      "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain/",
+      "text": "La France insoumise publie son plan pour faire des dits Outre-mer les avant-postes du progrès humain — Ce vendredi 11 décembre, à l’occasion de l’arrivée de Jean-Luc Mélenchon en Martinique pour son déplacement aux Antilles, La France insoumise présente son plan pour faire des dits Outre-mer les avant-postes du progrès humain. Les plans thématiques détaillent les mesures du gouvernement insoumis dans chaque domaine de l’action publique. Ils complètent L’Avenir en commun, le livre-programme publié le vendredi 6 novembre 2026. En macronie, les dits Outre-mer sont confrontés à la vie chère, car ils sont méthodiquement maintenus dans une situation de dépendance économique vis-à-vis de l’Hexagone. Les populations ultramarines sont également abandonnées par la puissance publique. Elles n’ont accès ni aux réseaux essentiels à une vie digne (transports, eau), ni aux services publics. La vie chère et leur abandon provoquent régulièrement des révoltes sociales massives, violemment réprimées et accentuées par les espoirs déçus et les promesses non tenues qui ont émaillé les mandats d’Emmanuel Macron. À ces crises sociales, qui poussent aux soulèvements populaires, s’ajoutent des crises institutionnelles, comme en Kanaky-Nouvelle-Calédonie, où la macronie a rompu avec les accords de Nouméa. Pour mettre fin à cet abandon, nous engagerons un plan pluriannuel d’investissement (canalisations, énergies renouvelables, agriculture, etc.) et de développement des services publics (transports, éducation, santé, logement, culture) à hauteur de 2 milliards d’euros par an, soit 10 milliards d’euros sur tout le quinquennat, pour répondre aux besoins des territoires dits ultramarins. Pour faire face aux urgences, le gouvernement insoumis prendra une série de mesures prioritaires pour lutter contre la vie chère, en finir avec la rupture d’égalité face aux services publics dans les dits Outre-mer et garantir le droit à l’eau à tous·tes les Ultramarin·es, comme : • Le blocage et l’encadrement des prix des produits de première nécessité (alimentation, énergie, carburant) et l’interdiction de la « réduflation » • Le renforcement du bouclier qualité-prix pour les Outre-mer • Le contrôle (et le blocage si nécessaire) du prix des billets d’avion entre les Outre-mer et l’Hexagone • La rénovation et le remplacement si nécessaire du réseau d’eau Au-delà de ces mesures d’urgence, ce plan détaille entre autres comment nous allons : • En finir avec les féodalités économiques • Mettre les dits Outre-mer aux avant-postes de la bifurcation écologique • Faire place à la culture ultramarine et reconnaître l’histoire coloniale des dits Outre-mer • Interpeller les politiques européennes au service du développement des dits Outre-mer • Faire des dits Outre-mer les fers de lance d’une diplomatie altermondialiste Il présente enfin nos mesures spécifiques pour répondre aux problématiques propres à chaque territoire dit d’Outre-mer : en Guadeloupe, en Martinique, en Guyane, en Kanaky-Nouvelle-Calédonie, à Mayotte, en Polynésie française, à La Réunion et dans les Terres australes et antarctiques françaises (TAAF).",
+      "claim": "La France insoumise publie son plan pour faire des dits Outre-mer les avant-postes du progrès humain",
+      "publishedAt": "2026-12-11T16:36:23.000Z",
+      "collectedAt": "2026-12-14T21:54:18.548Z",
+      "speaker": "candidat"
+    },
+    {
+      "id": "site-0dd1afcfdfb88ec6",
+      "candidateId": "melenchon",
+      "platform": "site-officiel",
+      "account": "melenchon2027.fr",
+      "postId": "0dd1afcfdfb88ec6",
+      "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-en-finir-avec-la-maltraitance-animale/",
+      "text": "La France insoumise publie son plan pour en finir avec la maltraitance animale — Ce jeudi 10 décembre, à l&rsquo;occasion de la journée internationale des droits des animaux, la France insoumise présente son plan pour protéger tous les animaux. Les plans thématiques détaillent les mesures du gouvernement insoumis dans chaque domaine de l&rsquo;action publique. Ils complètent L&rsquo;Avenir en commun, le livre-programme publié le vendredi 6 novembre 2026. Élevage intensif, pêche industrielle, captivité, expérimentation, chasses cruelles : partout, les animaux paient le prix des activités capitalistes. Ils sont tantôt considérés comme des ressources, tantôt comme des dommages collatéraux du changement climatique. Cette exploitation de la nature et des êtres vivants qui la composent a des conséquences graves pour le bien-être animal et notre environnement, mais aussi pour notre santé globale : déforestation, pollution liée à l&rsquo;élevage intensif, zoonoses, etc. En finir avec la maltraitance animale et le système qui la perpétue est donc une nécessité à la fois écologique, sanitaire et éthique. C&rsquo;est pourquoi, dès son arrivée au pouvoir, le gouvernement insoumis prendra une série de mesures prioritaires comme : • L&rsquo;interdiction et la fermeture au plus vite des fermes-usines • La sortie de l&rsquo;élevage en cages et de l&rsquo;élevage intensif le plus rapidement possible • Un moratoire sur les élevages de saumon • L&rsquo;interdiction d&rsquo;accès des 12 milles côtiers français aux navires-usines de pêche • L&rsquo;interdiction de la pêche électrique • Un moratoire sur la chasse dans les territoires frappés par des catastrophes écologiques Au-delà de ces mesures d&rsquo;urgence, ce plan détaille entre autres comment nous allons : • Sortir de l&rsquo;élevage intensif • En finir avec la maltraitance et l&rsquo;abandon des animaux aquatiques • Engager une révolution agro-alimentaire pour réduire notre consommation de produits d&rsquo;origine animale • Mettre fin à l&rsquo;exploitation des animaux pour le divertissement et à des fins médicales • Construire de nouvelles cohabitations pour vivre en harmonie avec les animaux",
+      "claim": "La France insoumise publie son plan pour en finir avec la maltraitance animale",
+      "publishedAt": "2026-12-10T16:59:24.000Z",
+      "collectedAt": "2026-12-14T21:54:18.548Z",
+      "speaker": "candidat"
+    },
+    {
+      "id": "site-25b807e54bac91db",
+      "candidateId": "melenchon",
+      "platform": "site-officiel",
+      "account": "melenchon2027.fr",
+      "postId": "25b807e54bac91db",
+      "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-remettre-la-laicite-au-service-de-lemancipation/",
+      "text": "La France insoumise publie son plan pour remettre la laïcité au service de l’émancipation — Ce mercredi 9 décembre, à l’occasion de la journée de la laïcité, la France insoumise publie son plan pour remettre la laïcité au service de l’émancipation. Les plans thématiques détaillent les mesures du gouvernement insoumis dans chaque domaine de l&rsquo;action publique. Ils complètent L&rsquo;Avenir en commun, le livre-programme publié le vendredi 6 novembre 2026. La laïcité républicaine est un principe vivant et porteur de droits inaliénables, garantis à tout membre de la société, français ou étranger. Ces droits sont la liberté de conscience et de culte, l’égalité des citoyen·nes en tout domaine sans discrimination aucune et la séparation du politique et du religieux. Dans une société laïque, chacun devrait pouvoir pratiquer sa religion librement, quelle qu&rsquo;elle soit. Pourtant, aujourd’hui les discriminations sont reprises jusqu’au plus haut de l&rsquo;État. Les discours stigmatisants et la mise en place de lois qui favorisent la discrimination raciale par les gouvernements successifs d’Emmanuel Macron participent pleinement à la propagation de l’islamophobie. Il en résulte une laïcité à deux vitesses. Nous prendrons une série de mesures pour mettre fin au dévoiement de la laïcité : • Abroger les mesures liberticides de la loi dite contre le « séparatisme » et le contrat d’engagement républicain • Rétablir l’Observatoire de la laïcité • Rétablir et augmenter les moyens et l’autonomie de la mission interministérielle de vigilance et de lutte contre les dérives sectaires (Miviludes) Au-delà de ces mesures, ce plan détaille comment nous remettrons la laïcité au service de l’émancipation : • Abroger le concordat d&rsquo;Alsace-Moselle dans ses dispositions concernant les cultes et le statut scolaire particulier et les divers statuts spécifiques en vigueur dans les Outre-mer • Renforcer le contrôle et le pilotage public des établissements privés sous contrat en refusant tout intermédiaire dans le dialogue entre ces derniers et l’État • Créer un service public laïc et gratuit des obsèques",
+      "claim": "La France insoumise publie son plan pour remettre la laïcité au service de l’émancipation",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "collectedAt": "2026-12-14T21:54:18.548Z",
+      "speaker": "candidat"
     },
     {
       "id": "site-78baa31a25d95af7",
@@ -127,6 +215,19 @@
       "speaker": "parti"
     },
     {
+      "id": "site-a255abb62cc28156",
+      "candidateId": "tondelier",
+      "platform": "site-officiel",
+      "account": "lesecologistes.fr",
+      "postId": "a255abb62cc28156",
+      "url": "https://www.lesecologistes.fr/posts/2J5lTeQuBnwePX4MoyLAWg/nucleaire-huit-reacteurs-de-plus-pour-noel-payables-en-plusieurs-fois-jusqu-en-2090",
+      "text": "Nucléaire : huit réacteurs de plus pour Noël, payables en plusieurs fois jusqu’en 2090 — Nucléaire : huit réacteurs de plus pour Noël, payables en plusieurs fois jusqu’en 2090",
+      "claim": "Nucléaire : huit réacteurs de plus pour Noël, payables en plusieurs fois jusqu’en 2090",
+      "publishedAt": "2026-12-08T18:14:36.000Z",
+      "collectedAt": "2026-12-14T21:54:26.032Z",
+      "speaker": "parti"
+    },
+    {
       "id": "bluesky-3n3wvk2sbqs22",
       "candidateId": "melenchon",
       "platform": "bluesky",
@@ -150,6 +251,45 @@
       "publishedAt": "2026-12-04T17:54:30.000Z",
       "collectedAt": "2026-12-05T13:57:28.444Z",
       "speaker": "parti"
+    },
+    {
+      "id": "site-4294d3aebba42069",
+      "candidateId": "tondelier",
+      "platform": "site-officiel",
+      "account": "lesecologistes.fr",
+      "postId": "4294d3aebba42069",
+      "url": "https://www.lesecologistes.fr/posts/2Cy1rbtzJZIIcZnKdOOwBp/record-historique-4-victoires-en-une-journee-a-l-assemblee",
+      "text": "Record historique : 4 victoires en une journée à l'Assemblée ! — Record historique : 4 victoires en une journée à l'Assemblée !",
+      "claim": "Record historique : 4 victoires en une journée à l'Assemblée !",
+      "publishedAt": "2026-12-04T17:54:30.000Z",
+      "collectedAt": "2026-12-14T21:54:26.032Z",
+      "speaker": "parti"
+    },
+    {
+      "id": "site-4195286029ced6de",
+      "candidateId": "melenchon",
+      "platform": "site-officiel",
+      "account": "melenchon2027.fr",
+      "postId": "4195286029ced6de",
+      "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-sur-le-handicap-pour-lever-les-obstacles-a-lacces-aux-droits-et-en-finir-avec-le-validisme/",
+      "text": "La France insoumise publie son plan sur le handicap, pour lever les obstacles à l’accès aux droits et en finir avec le validisme — À l’occasion de la Journée internationale des personnes handicapées ce jeudi 3 décembre, la France insoumise publie son plan pour lever les obstacles à l’accès aux droits et en finir avec le validisme. Les plans thématiques détaillent les mesures du gouvernement insoumis dans chaque domaine de l&rsquo;action publique. Ils complètent L&rsquo;Avenir en commun, le livre-programme publié le vendredi 6 novembre 2026. Le handicap touche jusqu’à 18,2 millions de personnes en France. Il est le premier motif de discrimination signalé auprès du Défenseur des droits depuis 8 ans et il représente plus de 20 % de ses saisines. Pourtant, la dernière grande loi en la matière a été adoptée il y a plus de 20 ans. Le validisme est entretenu par un système libéral qui place la rentabilité, la productivité et la performance individuelle au-dessus de l’égalité réelle. Il a été renforcé par les politiques d’Emmanuel Macron qui ont accentué les exclusions, violences et discriminations qui touchent les personnes handicapées. Avec la loi ELAN, la part des logements neufs devant être accessibles est ainsi passée de 100 % à 20 %. L’approche uniquement médicale du handicap persiste en France, au détriment de l’approche sociale. Nous substituerons à l&rsquo;approche uniquement centrée sur le soin une approche dominée par le droit. Nous prendrons une série de mesures d’urgence, comme : • Créer un droit opposable en cas de refus de prise en charge au sein des MDPH • Revaloriser l’AAH, aujourd&rsquo;hui inférieure de près de 300 € au seuil de pauvreté, et les pensions d’invalidité, au niveau du SMIC • Créer un véritable service public d’accompagnement des élèves en situation de handicap, avec un nouveau corps de fonctionnaires de catégorie B et un service de 24 h pour un temps plein Au-delà de ces mesures d’urgence, ce plan détaille comment nous avancerons vers la désinstitutionnalisation pour : • Garantir l’accessibilité universelle • Assurer le droit à l’éducation pour toutes et tous et lancer un grand plan d’adaptation des locaux, des transports scolaires et du périscolaire • Permettre la pleine insertion des personnes handicapées dans le monde du travail ordinaire, en accordant d&rsquo;abord le statut de salarié aux travailleuses et travailleurs en ESAT • Permettre à tout le monde de se soigner et sanctionner les refus de soin fondés sur le handicap",
+      "claim": "La France insoumise publie son plan sur le handicap, pour lever les obstacles à l’accès aux droits et en finir avec le validisme",
+      "publishedAt": "2026-12-03T10:00:00.000Z",
+      "collectedAt": "2026-12-14T21:54:18.548Z",
+      "speaker": "candidat"
+    },
+    {
+      "id": "site-6a338b3883282d6f",
+      "candidateId": "melenchon",
+      "platform": "site-officiel",
+      "account": "melenchon2027.fr",
+      "postId": "6a338b3883282d6f",
+      "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-faire-de-leau-un-bien-commun/",
+      "text": "La France insoumise publie son plan pour faire de l’eau un bien commun — Ce mercredi 2 décembre, en amont de l’occasion de la Conférence des Nations unies sur l’eau 2026 qui se tiendra du 8 au 10 décembre, la France insoumise présente son plan pour faire face au dérèglement du cycle de l’eau, dont dépend notre survie. Les plans thématiques détaillent les mesures du gouvernement insoumis dans chaque domaine de l’action publique. Ils complètent L’Avenir en commun, le livre-programme publié le vendredi 6 novembre 2026. L’eau est la condition d’existence de toute vie sur terre et de la vie en société. Pourtant, la sixième limite planétaire, celle du cycle de l’eau douce, a officiellement été franchie en 2023. En macronie, ce bien commun est accaparé par des multinationales et pollué par les industries polluantes et l’agrobusiness qu’elle laisse prospérer. Le droit à l’eau n’est pas garanti dans notre pays : 400 000 personnes n’ont pas accès à une eau sécurisée et 882 000 n’ont pas accès à des sanitaires de qualité. Dans les Outre-mer, ce droit est quotidiennement bafoué, et au moins la moitié de l’eau potabilisée se perd dans des réseaux vétustes. Il y a donc urgence à agir pour protéger ce bien commun et garantir à toutes et tous le droit à l’eau. C’est pourquoi, dès notre arrivée au pouvoir, nous prendrons une série de mesures prioritaires, comme : • la gratuité des premiers mètres cubes d’eau indispensables à une vie digne • le respect de l’interdiction des coupures d’eau et l’interdiction des réductions de débit • la mise en place d’un grand plan de rénovation des canalisations, en commençant en priorité par celles des réseaux des Outre-mer Au-delà de ces mesures d’urgence, ce plan détaille entre autres comment nous allons : • couper à la source la pollution de l’eau • instaurer la règle bleue • s’adapter face aux sécheresses et aux inondations • gérer l’eau de manière démocratique et planifiée • organiser la gestion de l’eau à partir des écorégions",
+      "claim": "La France insoumise publie son plan pour faire de l’eau un bien commun",
+      "publishedAt": "2026-12-02T16:55:31.000Z",
+      "collectedAt": "2026-12-14T21:54:18.548Z",
+      "speaker": "candidat"
     },
     {
       "id": "bluesky-3n3p5doud2225",
@@ -1088,6 +1228,51 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-60666275807b5c76",
+      "title": "Perpignan : la cr&#xE8;che XXL mise en place par la mairie est-elle l&#xE9;gale ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/perpignan-la-creche-xxl-mise-en-place-par-la-mairie-est-elle-legale_8329260.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-14T19:11:20.000Z",
+      "collectedAt": "2026-12-14T21:54:48.509Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-6fdb1772eae7d7be",
+      "title": "CNews : combien de sanctions l’Arcom a-t-elle prononcées contre la chaîne ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/cnews-combien-de-sanctions-l-arcom-a-t-elle-prononcees-contre-la-chaine_6821606_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-14T17:02:34.000Z",
+      "collectedAt": "2026-12-14T21:54:47.987Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-29c84a5f2b22b907",
+      "title": "101 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-14T17:00:06.000Z",
+      "collectedAt": "2026-12-14T21:54:47.987Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-74444f5861b017e2",
+      "title": "Blagues sexistes et racistes, accusations de harcèlement : de nouveaux élèves et enseignants témoignent contre le prof influenceur Lucas-Maths",
+      "url": "https://www.liberation.fr/checknews/blagues-sexistes-et-racistes-accusations-de-harcelement-de-nouveaux-eleves-et-enseignants-temoignent-contre-le-prof-influenceur-lucas-maths-20261214_T2LTOE7Z7VHU5KFCSPMRG3BOEM/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-14T05:30:00.000Z",
+      "collectedAt": "2026-12-14T21:54:48.901Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-25cc0f9fcf3b5bca",
+      "title": "VRAI OU FAUX. Le Canon fran&#xE7;ais est-il financ&#xE9; par ses banquets et non par le milliardaire Pierre-Edouard St&#xE9;rin&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-canon-francais-est-il-finance-par-ses-banquets-et-non-par-le-milliardaire-pierre-edouard-sterin_8313903.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-14T05:00:21.000Z",
+      "collectedAt": "2026-12-14T21:54:48.509Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-45d9a5f232e0515e",
       "title": "Entre la préférence nationale et l’égalité des droits, une longue bataille qui jalonne l’histoire française",
@@ -3801,53 +3986,6 @@
       "likelyCandidates": [
         "melenchon"
       ]
-    },
-    {
-      "id": "veille-decodeurs-8d842c22e360451e",
-      "title": "Sénatoriales 2026 : qui sont les candidats ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/23/senatoriales-2026-qui-sont-les-candidats_6780576_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-23T04:00:04.000Z",
-      "collectedAt": "2026-09-23T09:40:57.139Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-5a21a7aa1bb16844",
-      "title": "«C’était ça ou mourir» de Thélyson Orélien : le livre phénomène de la rentrée littéraire a-t-il été «intégralement rédigé» avec l’IA ?",
-      "url": "https://www.liberation.fr/checknews/cetait-ca-ou-mourir-de-thelyson-orelien-le-livre-phenomene-de-la-rentree-litteraire-a-t-il-ete-integralement-redige-avec-lia-20260922_DFM4TJMW2VBVDNJQ6VJTPFY55U/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-22T16:22:14.000Z",
-      "collectedAt": "2026-09-23T09:40:59.421Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-56693b133d6d499d",
-      "title": "Eric Zemmour veut expulser les étrangers en se basant sur une loi de 1945, une approximation historique et juridique",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/22/eric-zemmour-veut-expulser-les-etrangers-en-se-basant-sur-une-loi-de-1945-une-approximation-historique-et-juridique_6780244_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-22T15:00:09.000Z",
-      "collectedAt": "2026-09-23T09:40:57.139Z",
-      "likelyCandidates": [
-        "zemmour"
-      ]
-    },
-    {
-      "id": "veille-checknews-6a0c4db988aa125f",
-      "title": "Gilets jaunes : l’appel du 17 octobre peine à convaincre les historiques de 2018",
-      "url": "https://www.liberation.fr/checknews/gilets-jaunes-lappel-du-17-octobre-peine-a-convaincre-les-historiques-de-2018-20260922_DTAOUNMQDZA3TL5PT3OWQVD2AE/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-22T07:09:00.000Z",
-      "collectedAt": "2026-09-22T09:35:35.955Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-c9cb487d0dd5b08e",
-      "title": "Sénatoriales 2026 : à quoi sert le Sénat ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/22/senatoriales-2026-a-quoi-sert-le-senat_6779792_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-22T04:30:12.000Z",
-      "collectedAt": "2026-09-22T09:35:33.791Z",
-      "likelyCandidates": []
     }
   ]
 }
