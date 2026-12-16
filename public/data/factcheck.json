@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-14T21:54:48.909Z",
+  "generatedAt": "2026-12-16T00:53:04.731Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1228,6 +1228,33 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-31d0fed5dfa413cb",
+      "title": "Pouvoir d'achat&#xA0;: les courses sont-elles moins ch&#xE8;res en Allemagne, comme l'affirme le pr&#xE9;sident du groupement Les Mousquetaires&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/pouvoir-d-achat-les-courses-sont-elles-moins-cheres-en-allemagne-comme-l-affirme-le-president-du-groupement-les-mousquetaires_8330811.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-15T19:12:53.000Z",
+      "collectedAt": "2026-12-16T00:53:04.105Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-451bfffebc7c8c75",
+      "title": "Le RN impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
+      "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-15T15:58:41.000Z",
+      "collectedAt": "2026-12-16T00:53:04.723Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-fc8bb363ff806b74",
+      "title": "Quentin Deranque peut-il être qualifié de néonazi ?",
+      "url": "https://www.liberation.fr/checknews/quentin-deranque-peut-il-etre-qualifie-de-neonazi-20261215_YXFK3P7BJNCJ7JJ4HJUISKMJ6E/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-15T14:20:20.000Z",
+      "collectedAt": "2026-12-16T00:53:04.723Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-vrai-ou-faux-60666275807b5c76",
       "title": "Perpignan : la cr&#xE8;che XXL mise en place par la mairie est-elle l&#xE9;gale ?",
@@ -3957,35 +3984,6 @@
       "publishedAt": "2026-09-24T02:02:18.000Z",
       "collectedAt": "2026-09-24T09:40:01.451Z",
       "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-b21fc26a361196c9",
-      "title": "«Prix du public» de Radio Canada : le texte soumis par Thélyson Orélien, lauréat de l’édition 2012, était un plagiat de Louis Pauwels",
-      "url": "https://www.liberation.fr/checknews/prix-du-public-de-radio-canada-le-texte-soumis-par-thelyson-orelien-laureat-de-ledition-2012-etait-un-plagiat-de-louis-pauwels-20260923_OJ5ITOBPTJG3VEID6ZYIAADSA4/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-23T19:13:13.000Z",
-      "collectedAt": "2026-09-24T09:40:03.532Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-9f520805dfdbb7d5",
-      "title": "IA et littérature : le logiciel Pangram est-il vraiment fiable ?",
-      "url": "https://www.liberation.fr/checknews/ia-et-litterature-le-logiciel-pangram-est-il-vraiment-fiable-20260923_JBS2RZKAORA6PKYOTCL2ST7E7A/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-23T18:17:20.000Z",
-      "collectedAt": "2026-09-24T09:40:03.532Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-27b6ce6be0cd692a",
-      "title": "L’Allemagne est-elle vraiment championne des arrêts maladie en Europe, loin devant la France, comme l’affirme Mélenchon ?",
-      "url": "https://www.liberation.fr/checknews/lallemagne-est-elle-vraiment-championne-des-arrets-maladie-en-europe-loin-devant-la-france-comme-laffirme-melenchon-20260923_REPJ65WSZREYLLDNAWFZK5USXU/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-23T11:09:13.000Z",
-      "collectedAt": "2026-09-24T09:40:03.532Z",
-      "likelyCandidates": [
-        "melenchon"
-      ]
     }
   ]
 }
