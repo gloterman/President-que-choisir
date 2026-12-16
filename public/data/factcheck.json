@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T00:53:04.731Z",
+  "generatedAt": "2026-12-16T15:44:50.866Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1228,6 +1228,53 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-c871c9ffc9a91d31",
+      "title": "Comment une opération d’hameçonnage a ciblé des équipes de candidats à la présidentielle, en usurpant l’identité de journalistes de «Libération»",
+      "url": "https://www.liberation.fr/checknews/comment-une-operation-dhameconnage-a-cible-des-equipes-de-candidats-a-la-presidentielle-en-usurpant-lidentite-de-journalistes-de-liberation-20261216_ZRA2FXI7PBFK5NSK3IB6LWV4OU/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-16T13:28:55.000Z",
+      "collectedAt": "2026-12-16T15:44:50.860Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-0f66f9e1e9aacc42",
+      "title": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-16T11:30:05.000Z",
+      "collectedAt": "2026-12-16T15:44:48.153Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-cd60cb219b57ad8c",
+      "title": "Fusion nucléaire : la Chine a-t-elle déjà battu de plusieurs heures le record établi par le CEA à Cadarache ?",
+      "url": "https://www.liberation.fr/checknews/fusion-nucleaire-la-chine-a-t-elle-deja-battu-de-plusieurs-heures-le-record-etabli-par-le-cea-a-cadarache-20261216_FV5OAF6VIBFFHJ52VPPFYO324Q/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-16T07:25:00.000Z",
+      "collectedAt": "2026-12-16T15:44:50.860Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-ff56b6218af8dbab",
+      "title": "Présidentielle 2027 : un schéma pour comprendre le calendrier judiciaire de Marine Le Pen et les implications sur sa campagne",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/presidentielle-2027-un-schema-pour-comprendre-le-calendrier-judiciaire-de-marine-le-pen-et-les-implications-sur-sa-campagne_6822147_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-16T06:00:01.000Z",
+      "collectedAt": "2026-12-16T15:44:48.153Z",
+      "likelyCandidates": [
+        "lepen"
+      ]
+    },
+    {
+      "id": "veille-decodeurs-91f7e55435599bad",
+      "title": "Affaire Epstein : les soupçons de la Deutsche Bank sur l’utilisation d’une société liée à Caroline Lang à des fins d’exploitation sexuelle",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/la-societe-de-jeffrey-epstein-et-caroline-lang-a-ete-dans-le-viseur-de-la-deutsche-bank-pour-risques-de-blanchiment-et-d-exploitation-sexuelle_6822142_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-16T05:00:15.000Z",
+      "collectedAt": "2026-12-16T15:44:48.153Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-vrai-ou-faux-31d0fed5dfa413cb",
       "title": "Pouvoir d'achat&#xA0;: les courses sont-elles moins ch&#xE8;res en Allemagne, comme l'affirme le pr&#xE9;sident du groupement Les Mousquetaires&#xA0;?",
@@ -3936,53 +3983,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-09-25T10:37:15.000Z",
       "collectedAt": "2026-09-26T09:40:23.855Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-44f1ffcbbaa34518",
-      "title": "Visite du pape en France : tout ce qu’il faut savoir sur le séjour de Léon XIV",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/25/visite-du-pape-en-france-tout-ce-qu-il-faut-savoir-sur-le-sejour-de-leon-xiv_6781935_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-25T04:00:13.000Z",
-      "collectedAt": "2026-09-25T09:57:50.146Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-c6195a37f346d319",
-      "title": "«60 milliards d’euros d’aides publiques englouties par les associations» : que vaut l’estimation reprise en une du «JDD» ?",
-      "url": "https://www.liberation.fr/checknews/60-milliards-deuros-daides-publiques-englouties-par-les-associations-que-vaut-lestimation-reprise-en-une-du-jdd-20260924_3QDYLQC4GVCKXFUHEFQKSNBZBI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-24T15:51:15.000Z",
-      "collectedAt": "2026-09-25T09:57:52.301Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-5fca8bc35beb9d3c",
-      "title": "CARTE Les pénuries de carburants dans les stations-service près de chez vous",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/24/penuries-de-carburants-est-il-difficile-de-s-approvisionner-pres-de-chez-vous-la-reponse-en-cartes_6781531_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-24T14:00:06.000Z",
-      "collectedAt": "2026-09-25T09:57:50.146Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-d79e022d29fdefab",
-      "title": "VRAI OU FAUX. Rapha&#xEB;l Glucksmann a-t-il soutenu Nicolas Sarkozy lors de la campagne pr&#xE9;sidentielle de 2007&#xA0;?",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-raphael-glucksmann-a-t-il-soutenu-nicolas-sarkozy-lors-de-la-campagne-presidentielle-de-2007_8206151.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-24T11:05:20.000Z",
-      "collectedAt": "2026-09-25T09:57:51.570Z",
-      "likelyCandidates": [
-        "glucksmann"
-      ]
-    },
-    {
-      "id": "veille-decodeurs-4e872c59227bce9e",
-      "title": "Carburant : la carte des prix de l’essence et du gasoil autour de chez vous",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/24/carburant-la-carte-des-prix-de-l-essence-et-du-gasoil-autour-de-chez-vous_6670140_4355771.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-24T02:02:18.000Z",
-      "collectedAt": "2026-09-24T09:40:01.451Z",
       "likelyCandidates": []
     }
   ]
