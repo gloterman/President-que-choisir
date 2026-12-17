@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T15:44:50.866Z",
+  "generatedAt": "2026-12-17T11:24:17.102Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,18 @@
     }
   ],
   "quotes": [
+    {
+      "id": "bluesky-3n4sctbousc2v",
+      "candidateId": "melenchon",
+      "platform": "bluesky",
+      "account": "jlmelenchon.bsky.social",
+      "postId": "3n4sctbousc2v",
+      "url": "https://bsky.app/profile/jlmelenchon.bsky.social/post/3n4sctbousc2v",
+      "text": "En formant une ligue de résistance aux mesures de Trump, le Mexique, le Brésil et le Canada ouvrent une nouvelle étape dans la dislocation de l'Empire. Un bon exemple à méditer. La puissance au 21e siècle n'est plus ce qu'elle a été à l'âge des canonnières.",
+      "claim": "En formant une ligue de résistance aux mesures de Trump, le Mexique, le Brésil et le Canada ouvrent une nouvelle étape dans la dislocation de l'Empire. Un bon exemple à méditer. La puissance au 21e siècle n'est plus ce qu'elle a été à l'âge des canonnières.",
+      "publishedAt": "2026-12-16T15:47:50.325Z",
+      "collectedAt": "2026-12-17T11:24:15.087Z"
+    },
     {
       "id": "bluesky-3n4ngfkajac24",
       "candidateId": "melenchon",
@@ -1228,6 +1240,44 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-385e8dceb7b11d7f",
+      "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-17T05:00:16.000Z",
+      "collectedAt": "2026-12-17T11:24:15.135Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-cfc3dc36da5dd7b7",
+      "title": "D&#xE9;ch&#xE9;ance de nationalit&#xE9;&#xA0;: d'o&#xF9; vient la mesure&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/decheance-de-nationalite-d-ou-vient-la-mesure_8332512.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-16T19:47:36.000Z",
+      "collectedAt": "2026-12-17T11:24:16.282Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-308c9622f82e3db0",
+      "title": "Mort de Valentin Rey : qui sont les militants d’extrême droite qui ont défilé à Nîmes ?",
+      "url": "https://www.liberation.fr/checknews/mort-de-valentin-rey-qui-sont-les-militants-dextreme-droite-qui-ont-defile-a-nimes-20261216_H6RYQCPTJJH4NKPOBH5QMSVDMM/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-16T17:13:55.000Z",
+      "collectedAt": "2026-12-17T11:24:17.097Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-7410a3e96d481418",
+      "title": "VRAI OU FAUX. Le porte-parole de David Lisnard a-t-il tenu des \"propos r&#xE9;visionnistes\" sur le r&#xE9;gime de Vichy, comme l'en accuse le parti Renaissance&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-16T16:51:46.000Z",
+      "collectedAt": "2026-12-17T11:24:16.282Z",
+      "likelyCandidates": [
+        "lisnard"
+      ]
+    },
     {
       "id": "veille-checknews-c871c9ffc9a91d31",
       "title": "Comment une opération d’hameçonnage a ciblé des équipes de candidats à la présidentielle, en usurpant l’identité de journalistes de «Libération»",
@@ -3947,42 +3997,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-09-26T10:00:04.000Z",
       "collectedAt": "2026-09-27T10:19:25.957Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-2d3f910590e5900b",
-      "title": "VRAI OU FAUX. TotalEnergies ne fait-il vraiment \"pas de marge\" en France, comme l'affirme Emmanuel Macron&#xA0;?",
-      "url": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/totalenergies/vrai-ou-faux-totalenergies-ne-fait-il-vraiment-pas-de-marge-en-france-comme-l-affirme-emmanuel-macron_8209730.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-09-26T04:55:19.000Z",
-      "collectedAt": "2026-09-26T09:40:23.225Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-99ec5e277ff797f5",
-      "title": "La propriétaire française d’un vaste patrimoine immobilier à Dubaï écrouée à Paris",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/25/la-proprietaire-francaise-d-un-vaste-patrimoine-immobilier-a-dubai-ecrouee-a-paris_6782625_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-25T17:32:44.000Z",
-      "collectedAt": "2026-09-26T09:40:22.054Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-ad0a8287107f444c",
-      "title": "Sénatoriales 2026 : qui sont les grands électeurs qui vont voter dimanche ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/25/senatoriales-2026-qui-sont-les-grands-electeurs-qui-vont-voter-dimanche_6782469_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-25T12:00:09.000Z",
-      "collectedAt": "2026-09-26T09:40:22.054Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-2b3d58849909e893",
-      "title": "IA : Jules Torres, chef du service politique au «JDD», rédige-t-il ses articles avec ChatGPT ?",
-      "url": "https://www.liberation.fr/checknews/ia-jules-torres-chef-du-service-politique-au-jdd-redige-t-il-ses-articles-avec-chatgpt-20260925_X4YVW3OK6ZD75LBEK62UY5JJOQ/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-25T10:37:15.000Z",
-      "collectedAt": "2026-09-26T09:40:23.855Z",
       "likelyCandidates": []
     }
   ]
