@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T11:24:17.102Z",
+  "generatedAt": "2026-12-18T10:54:51.228Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1240,6 +1240,44 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-34fd675947eb7483",
+      "title": "Zone euro : comment des oiseaux et bâtiments de l’UE sont apparus sur les futurs billets ?",
+      "url": "https://www.liberation.fr/checknews/zone-euro-comment-des-oiseaux-et-batiments-de-lue-sont-apparus-sur-les-futurs-billets-20261218_OINOYLPVF5FN3B4GPGMAXU2WRA/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-18T08:43:31.000Z",
+      "collectedAt": "2026-12-18T10:54:51.221Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-cb5dbd5a056774a6",
+      "title": "Présidentielle 2027 : quelles sont les règles de l’Arcom pour le temps de parole des candidats dans les médias et sur les plateformes ?",
+      "url": "https://www.liberation.fr/checknews/presidentielle-2027-quelles-sont-les-regles-de-larcom-pour-le-temps-de-parole-des-candidats-dans-les-medias-et-sur-les-plateformes-20261218_34RJCUTGIJF3FLSQSNWQPCE4XI/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-18T05:00:01.000Z",
+      "collectedAt": "2026-12-18T10:54:51.221Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-cfdf85a508d438a5",
+      "title": "Le porte-parole de David Lisnard a-t-il tenu des propos r&#xE9;visionnistes, comme l'affirme le parti Renaissance&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-17T19:54:16.000Z",
+      "collectedAt": "2026-12-18T10:54:50.538Z",
+      "likelyCandidates": [
+        "lisnard"
+      ]
+    },
+    {
+      "id": "veille-checknews-294c89614a05b768",
+      "title": "Affaire Epstein : quels documents peuvent être dévoilés par le «Transparency Act II», auquel Trump a tenté de mettre son veto ?",
+      "url": "https://www.liberation.fr/checknews/affaire-epstein-quels-documents-peuvent-etre-devoiles-par-le-transparency-act-ii-auquel-trump-a-tente-de-mettre-son-veto-20261217_QWOHFT7GGRAH5KQDQJMZKEWT4I/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-17T17:12:13.000Z",
+      "collectedAt": "2026-12-18T10:54:51.221Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-385e8dceb7b11d7f",
       "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
@@ -3961,42 +3999,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-09-28T07:38:14.000Z",
       "collectedAt": "2026-09-28T11:22:52.960Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-45e9681b9ec40904",
-      "title": "Sénatoriales 2026 : la nouvelle composition du Sénat, en graphiques",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/27/senatoriales-2026-la-nouvelle-composition-du-senat-en-graphiques_6784562_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-27T21:46:25.000Z",
-      "collectedAt": "2026-09-28T11:22:52.960Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-0808feb5fec85972",
-      "title": "Ce qu’il faut retenir de l’actualité du week-end des 26 et 27 septembre",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/27/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-26-et-27-septembre_6784483_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-27T17:00:04.000Z",
-      "collectedAt": "2026-09-28T11:22:52.960Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-fd2f1231d86eb458",
-      "title": "Sénatoriales 2026 : les résultats des élections en direct et en détail",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/27/senatoriales-2026-les-resultats-des-elections-en-direct-et-en-detail_6784134_4355771.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-27T16:54:45.000Z",
-      "collectedAt": "2026-09-28T11:22:52.960Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-f7dc89e6979af1ae",
-      "title": "Escroquerie aux mutuelles : l’enquête qui a démantelé une fraude généralisée dans le secteur de l’optique",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/26/escroquerie-aux-mutuelles-l-enquete-qui-a-demantele-une-fraude-generalisee-dans-le-secteur-de-l-optique_6783120_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-26T10:00:04.000Z",
-      "collectedAt": "2026-09-27T10:19:25.957Z",
       "likelyCandidates": []
     }
   ]
