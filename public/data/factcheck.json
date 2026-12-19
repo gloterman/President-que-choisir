@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T10:54:51.228Z",
+  "generatedAt": "2026-12-19T10:26:07.141Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -76,6 +76,19 @@
     }
   ],
   "quotes": [
+    {
+      "id": "site-aa071795e7fa1201",
+      "candidateId": "glucksmann",
+      "platform": "site-officiel",
+      "account": "place-publique.eu",
+      "postId": "aa071795e7fa1201",
+      "url": "https://www.place-publique.eu/posts/3FwVDe8Wozv6GWoCCDTvTx/euro-numerique-la-victoire-d-aurore-lalucq-pour-l-europe",
+      "text": "Euro numérique : La victoire d’Aurore Lalucq pour l’Europe ! — Euro numérique : La victoire d’Aurore Lalucq pour l’Europe !",
+      "claim": "Euro numérique : La victoire d’Aurore Lalucq pour l’Europe !",
+      "publishedAt": "2026-12-18T15:56:12.000Z",
+      "collectedAt": "2026-12-19T10:25:44.983Z",
+      "speaker": "parti"
+    },
     {
       "id": "bluesky-3n4sctbousc2v",
       "candidateId": "melenchon",
@@ -1240,6 +1253,33 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-vrai-ou-faux-50befc1e38d2620c",
+      "title": "VRAI OU FAUX. Y a-t-il vraiment eu \"2,5&#xA0;millions d'emplois cr&#xE9;&#xE9;s\" depuis l'arriv&#xE9;e au pouvoir d'Emmanuel Macron, comme l'affirme le porte-parole du gouvernement&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-y-a-t-il-vraiment-eu-2-5-millions-d-emplois-crees-depuis-l-arrivee-au-pouvoir-d-emmanuel-macron-comme-l-affirme-le-porte-parole-du-gouvernement_8333412.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-19T06:02:45.000Z",
+      "collectedAt": "2026-12-19T10:26:06.620Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-4631dccb8fd64d1b",
+      "title": "Budget 2027 : le détail mesure par mesure des textes adoptés définitivement par le Parlement",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/18/budget-2027-le-detail-mesure-par-mesure-des-textes-adoptes-definitivement-par-le-parlement_6822890_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-18T20:23:32.000Z",
+      "collectedAt": "2026-12-19T10:26:05.555Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-167263688b5d5c36",
+      "title": "Lucas-Maths : le rectorat d’Aix-Marseille ouvre une enquête sur les accusations visant le prof influenceur",
+      "url": "https://www.liberation.fr/checknews/lucas-maths-le-rectorat-daix-marseille-ouvre-une-enquete-sur-les-accusations-visant-le-prof-influenceur-20261218_IRE6ERXSMFG77K4S3DVKOXSBQA/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-18T12:23:43.000Z",
+      "collectedAt": "2026-12-19T10:26:07.135Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-checknews-34fd675947eb7483",
       "title": "Zone euro : comment des oiseaux et bâtiments de l’UE sont apparus sur les futurs billets ?",
@@ -3972,33 +4012,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-09-29T04:30:09.000Z",
       "collectedAt": "2026-09-29T11:00:37.296Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-80f90f0227d245df",
-      "title": "L’IGPN saisie après un tir policier en plein visage d’un lycéen, lors d’un blocus dans le Val-d’Oise",
-      "url": "https://www.liberation.fr/checknews/ligpn-saisie-apres-un-tir-policier-en-plein-visage-dun-lyceen-lors-dun-blocus-dans-le-val-doise-20260928_KUVRA4XQLRBFNIOM4S2PRI7T4Y/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-28T16:17:02.000Z",
-      "collectedAt": "2026-09-29T11:00:39.617Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-efcd43bd9eaeaf94",
-      "title": "Quel est vraiment le niveau de vie des retraités en France ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/28/quel-est-vraiment-le-niveau-de-vie-des-retraites-en-france_6785049_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-28T12:14:49.000Z",
-      "collectedAt": "2026-09-29T11:00:37.296Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-7c479cb2a93a0c19",
-      "title": "Quiz : Savez-vous comment Céline Dion est devenue Céline Dion ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/28/savez-vous-comment-celine-dion-est-devenue-celine-dion-tentez-de-repondre-a-notre-quiz_6680831_4355771.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-28T07:38:14.000Z",
-      "collectedAt": "2026-09-28T11:22:52.960Z",
       "likelyCandidates": []
     }
   ]
