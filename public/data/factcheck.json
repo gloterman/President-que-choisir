@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T10:26:07.141Z",
+  "generatedAt": "2026-12-20T10:31:43.424Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1253,6 +1253,24 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-dd66e076f149da0a",
+      "title": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-19T16:00:09.000Z",
+      "collectedAt": "2026-12-20T10:31:42.203Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-4d0e8197ba4e53df",
+      "title": "VRAI OU FAUX. La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts&#xA0;?",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-19T13:42:48.000Z",
+      "collectedAt": "2026-12-20T10:31:42.884Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-vrai-ou-faux-50befc1e38d2620c",
       "title": "VRAI OU FAUX. Y a-t-il vraiment eu \"2,5&#xA0;millions d'emplois cr&#xE9;&#xE9;s\" depuis l'arriv&#xE9;e au pouvoir d'Emmanuel Macron, comme l'affirme le porte-parole du gouvernement&#xA0;?",
@@ -3994,24 +4012,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-09-29T11:11:38.000Z",
       "collectedAt": "2026-09-30T10:51:15.034Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-6b427e4fbe808172",
-      "title": "«On continue de morfler» : à l’école Jeanne-d’Arc de Montrouge, les profs toujours confrontés à «des méthodes génératrices de peur»",
-      "url": "https://www.liberation.fr/checknews/on-continue-de-morfler-a-lecole-jeanne-darc-de-montrouge-les-profs-toujours-confrontes-a-des-methodes-generatrices-de-peur-20260929_LNZVD5RNRBGBVMVGGVRXOZDO3Y/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-29T05:12:00.000Z",
-      "collectedAt": "2026-09-29T11:00:39.617Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-0ca2ced25336047f",
-      "title": "Présidentielle 2027 : les candidats disent-ils la vérité sur le climat ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/29/presidentielle-2027-les-candidats-disent-ils-la-verite-sur-le-climat_6785555_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-29T04:30:09.000Z",
-      "collectedAt": "2026-09-29T11:00:37.296Z",
       "likelyCandidates": []
     }
   ]
