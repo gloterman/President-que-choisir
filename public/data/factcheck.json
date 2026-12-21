@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T10:31:43.424Z",
+  "generatedAt": "2026-12-21T12:31:33.429Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1253,6 +1253,24 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-2fe52851ffd6b4af",
+      "title": "Guerre en Ukraine : au moins 33 Français ont été tués sur le front, d’après le décompte de «Libération»",
+      "url": "https://www.liberation.fr/checknews/guerre-en-ukraine-au-moins-33-francais-ont-ete-tues-sur-le-front-dapres-le-decompte-de-liberation-20261221_5T7E6ZFPNRAYVDE5A73OKM3QY4/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-21T06:03:00.000Z",
+      "collectedAt": "2026-12-21T12:31:33.421Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-399a5e7bb6b204a3",
+      "title": "Ce qu’il faut retenir de l’actualité du week-end des 19 et 20 décembre",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/20/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-19-et-20-decembre_6823773_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-20T17:05:11.000Z",
+      "collectedAt": "2026-12-21T12:31:30.964Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-dd66e076f149da0a",
       "title": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
@@ -3994,24 +4012,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-09-29T16:30:00.000Z",
       "collectedAt": "2026-09-30T10:51:13.305Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-325b7bd8875f4fbc",
-      "title": "Non, les députés ne se sont pas augmentés de 5 900 à 7 200 euros par mois",
-      "url": "https://www.liberation.fr/checknews/non-les-deputes-ne-se-sont-pas-augmentes-de-5-900-a-7-200-euros-par-mois-20260929_ZFDLTNSILNFIJDFUF2YS7AKS7A/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-29T13:38:06.000Z",
-      "collectedAt": "2026-09-30T10:51:15.034Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-7556a1f29220b593",
-      "title": "Bally Bagayoko et la poubelle en feu : «CheckNews» a retrouvé une vidéo qui met à mal la version de l’extrême droite",
-      "url": "https://www.liberation.fr/checknews/bally-bagayoko-et-la-poubelle-en-feu-checknews-a-retrouve-une-video-qui-met-mal-la-version-de-lextreme-droite-20260929_N2LIM2TYAZBMNCL4DLRXKYYWVI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-29T11:11:38.000Z",
-      "collectedAt": "2026-09-30T10:51:15.034Z",
       "likelyCandidates": []
     }
   ]
