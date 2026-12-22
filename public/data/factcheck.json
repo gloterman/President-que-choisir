@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T12:31:33.429Z",
+  "generatedAt": "2026-12-22T12:21:59.716Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1253,6 +1253,15 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-7399c6aec8e04ef3",
+      "title": "Un hackeur affirme avoir récupéré les données personnelles de plusieurs dizaines de milliers de journalistes français",
+      "url": "https://www.liberation.fr/checknews/un-hacker-affirme-avoir-recupere-les-donnees-personnelles-de-plusieurs-dizaines-de-milliers-de-journalistes-francais-20261221_OKGKFL2WXRBSVHJVDSDAJIOV5E/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-21T14:34:49.000Z",
+      "collectedAt": "2026-12-22T12:21:59.711Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-checknews-2fe52851ffd6b4af",
       "title": "Guerre en Ukraine : au moins 33 Français ont été tués sur le front, d’après le décompte de «Libération»",
@@ -4003,15 +4012,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-09-29T17:23:11.000Z",
       "collectedAt": "2026-09-30T10:51:15.034Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-57a28576ae8c7c14",
-      "title": "Le blocage des prix des carburants provoquerait-il des pénuries ? Les arguments de la gauche passés au crible",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/29/le-blocage-des-prix-des-carburants-provoquerait-il-des-penuries-les-arguments-de-la-gauche-passes-au-crible_6785665_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-29T16:30:00.000Z",
-      "collectedAt": "2026-09-30T10:51:13.305Z",
       "likelyCandidates": []
     }
   ]
