@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T12:21:59.716Z",
+  "generatedAt": "2026-12-23T11:57:31.574Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -329,6 +329,19 @@
       "collectedAt": "2026-12-03T04:30:52.872Z"
     },
     {
+      "id": "site-060d3e8a02031b01",
+      "candidateId": "retailleau",
+      "platform": "site-officiel",
+      "account": "republicains.fr",
+      "postId": "060d3e8a02031b01",
+      "url": "https://republicains.fr/actualites/2026/12/02/30-minutes-de-travail-en-plus-par-jour-ne-vont-tuer-personne/",
+      "text": "30 minutes de travail en plus par jour ne vont tuer personne. — L’article 30 minutes de travail en plus par jour ne vont tuer personne. est apparu en premier sur Les Républicains.",
+      "claim": "30 minutes de travail en plus par jour ne vont tuer personne.",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "collectedAt": "2026-12-23T11:57:24.890Z",
+      "speaker": "parti"
+    },
+    {
       "id": "site-9d9a6b2f924c9582",
       "candidateId": "melenchon",
       "platform": "site-officiel",
@@ -528,6 +541,19 @@
       "collectedAt": "2026-11-05T12:53:40.525Z"
     },
     {
+      "id": "site-cf46ea469833ca55",
+      "candidateId": "retailleau",
+      "platform": "site-officiel",
+      "account": "republicains.fr",
+      "postId": "cf46ea469833ca55",
+      "url": "https://republicains.fr/actualites/2026/11/03/je-propose-dorganiser-3-debats-dici-decembre/",
+      "text": "Je propose d’organiser 3 débats d’ici décembre — L’article Je propose d&rsquo;organiser 3 débats d&rsquo;ici décembre est apparu en premier sur Les Républicains.",
+      "claim": "Je propose d’organiser 3 débats d’ici décembre",
+      "publishedAt": "2026-11-03T11:00:00.000Z",
+      "collectedAt": "2026-12-23T11:57:24.890Z",
+      "speaker": "parti"
+    },
+    {
       "id": "bluesky-3mymtoq7fj223",
       "candidateId": "melenchon",
       "platform": "bluesky",
@@ -575,6 +601,19 @@
       "claim": "Pendant que les chaînes d'info inondent d'images de violence dans des dizaines de villes, tout se déroule dans le calme avec des dizaines de milliers de gens calmement mobilisés. Deux mondes, deux réalités.",
       "publishedAt": "2026-10-17T13:04:07.884Z",
       "collectedAt": "2026-10-18T09:16:58.035Z"
+    },
+    {
+      "id": "site-685dcb5481b9d910",
+      "candidateId": "retailleau",
+      "platform": "site-officiel",
+      "account": "republicains.fr",
+      "postId": "685dcb5481b9d910",
+      "url": "https://republicains.fr/actualites/2026/10/15/lelection-de-2027-sera-celle-de-la-derniere-chance-le-sursaut-ou-le-chaos-2/",
+      "text": "L’élection de 2027 sera celle de la dernière chance : le sursaut ou le chaos. — L’article L’élection de 2027 sera celle de la dernière chance : le sursaut ou le chaos. est apparu en premier sur Les Républicains.",
+      "claim": "L’élection de 2027 sera celle de la dernière chance : le sursaut ou le chaos.",
+      "publishedAt": "2026-10-15T10:02:00.000Z",
+      "collectedAt": "2026-12-23T11:57:24.890Z",
+      "speaker": "parti"
     },
     {
       "id": "site-be60f1419d53f560",
@@ -1253,6 +1292,24 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-2ba935d95652bef2",
+      "title": "Les marchés de Noël, faux temples de la tradition depuis plusieurs siècles",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/23/les-marches-de-noel-faux-temples-de-la-tradition-depuis-plusieurs-siecles_6824804_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-23T04:00:24.000Z",
+      "collectedAt": "2026-12-23T11:57:30.046Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-a0a4e91a925ecaf7",
+      "title": "Lire sur les lèvres, deviner un code PIN… La dernière version de ChatGPT est-elle vraiment capable de telles prouesses ?",
+      "url": "https://www.liberation.fr/checknews/lire-sur-les-levres-deviner-un-code-pin-la-derniere-version-de-chatgpt-est-elle-vraiment-capable-de-telles-prouesses-20261222_GQ67XFO3J5HRXLU46ISCSYK5SM/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-22T14:48:55.000Z",
+      "collectedAt": "2026-12-23T11:57:31.568Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-checknews-7399c6aec8e04ef3",
       "title": "Un hackeur affirme avoir récupéré les données personnelles de plusieurs dizaines de milliers de journalistes français",
@@ -3992,26 +4049,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-09-30T18:52:37.000Z",
       "collectedAt": "2026-10-01T11:18:04.942Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-0cfbe51edd0499e1",
-      "title": "Baisser la TVA sur les carburants : la proposition de Marine Le Pen est-elle réaliste ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/09/30/baisser-la-tva-sur-les-carburants-la-proposition-de-marine-le-pen-est-elle-realiste_6786069_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-09-30T13:00:08.000Z",
-      "collectedAt": "2026-10-01T11:18:02.220Z",
-      "likelyCandidates": [
-        "lepen"
-      ]
-    },
-    {
-      "id": "veille-checknews-cec7238b7e803356",
-      "title": "Le média d’extrême droite Frontières a-t-il fortement recours à l’IA pour les articles de son site web ?",
-      "url": "https://www.liberation.fr/checknews/le-media-dextreme-droite-frontieres-a-t-il-fortement-recours-a-lia-pour-les-articles-de-son-site-web-20260929_YXXF2WSAGNB7XLH5DYDDNKXJG4/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-29T17:23:11.000Z",
-      "collectedAt": "2026-09-30T10:51:15.034Z",
       "likelyCandidates": []
     }
   ]
