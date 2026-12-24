@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-23T11:57:31.574Z",
+  "generatedAt": "2026-12-24T12:03:30.517Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1292,6 +1292,42 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-b1c81f44c8566964",
+      "title": "Maintien de l’ordre : dans quel contexte des chiens ont-ils été déployés par la police lors de la manifestation du 19 décembre à Paris ?",
+      "url": "https://www.liberation.fr/checknews/maintien-de-lordre-dans-quel-contexte-des-chiens-ont-ils-ete-deployes-par-la-police-lors-de-la-manifestation-du-19-decembre-a-paris-20261224_WPOL3ZTUVBD3PEAMKB5EJH6FUQ/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-24T08:23:09.000Z",
+      "collectedAt": "2026-12-24T12:03:30.510Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-60b3ecd5cb397ec0",
+      "title": "La dinde de Noël, un marronnier trop réchauffé (et historiquement infondé)",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/la-dinde-de-noel-un-marronnier-trop-rechauffe-et-historiquement-infonde_6825045_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-24T05:00:15.000Z",
+      "collectedAt": "2026-12-24T12:03:27.754Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-vrai-ou-faux-cd090108c159afb1",
+      "title": "VRAI OU FAUX. Le ministre des Affaires &#xE9;trang&#xE8;res fran&#xE7;ais, Jean-No&#xEB;l Barrot, est-il vraiment entr&#xE9; dans Gaza&#xA0;?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-ministre-des-affaires-etrangeres-francais-jean-noel-barrot-est-il-vraiment-entre-dans-gaza_8341232.html#xtor=RSS-3-%5Bvrai-ou-fake%5D",
+      "publisher": "franceinfo",
+      "publishedAt": "2026-12-23T17:16:58.000Z",
+      "collectedAt": "2026-12-24T12:03:29.653Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-ce0b1056e0908739",
+      "title": "Mouvement lycéen : pourquoi Manel Ben Boubaker, «prof décoloniale» de Seine-Saint-Denis, a-t-elle été convoquée par le rectorat ?",
+      "url": "https://www.liberation.fr/checknews/mouvement-lyceen-pourquoi-manel-ben-boubaker-prof-decoloniale-de-seine-saint-denis-a-t-elle-ete-convoquee-par-le-rectorat-20261223_UHXT5DCSXBFMHA6C6XGTYKAZRI/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-23T15:36:26.000Z",
+      "collectedAt": "2026-12-24T12:03:30.510Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-2ba935d95652bef2",
       "title": "Les marchés de Noël, faux temples de la tradition depuis plusieurs siècles",
@@ -4013,42 +4049,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-10-01T15:18:55.000Z",
       "collectedAt": "2026-10-02T10:50:22.601Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-9d777a5911c35750",
-      "title": "Flydubai : comment un plombier, un assureur, un banquier et un dentiste ont empêché le crash du vol Dubaï-Tel Aviv",
-      "url": "https://www.liberation.fr/checknews/flydubai-comment-un-plombier-un-assureur-un-banquier-et-un-dentiste-ont-empeche-le-crash-du-vol-dubai-tel-aviv-20261001_REU2IS2D65F5ZBSQROSWEXCFFI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-01T14:20:45.000Z",
-      "collectedAt": "2026-10-02T10:50:22.601Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-7f789a87df7e8e01",
-      "title": "Piratage du fisc : un rapport relève une multitude de «faiblesses» dans les systèmes informatiques de la DGFip",
-      "url": "https://www.liberation.fr/checknews/piratage-du-fisc-un-rapport-releve-une-multitude-de-faiblesses-dans-les-systemes-informatiques-de-la-dgfip-20261001_HEJUX7P5LNDIBKLUIC3US73Y4I/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-01T06:34:13.000Z",
-      "collectedAt": "2026-10-01T11:18:04.942Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-b9b3b7aa6340b9a4",
-      "title": "Le \"Vrai ou faux\" organise son premier \"festival\" et propose une grande soir&#xE9;e interactive",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/le-vrai-ou-faux-organise-son-premier-festival-et-propose-une-grande-soiree-interactive_8216947.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-10-01T04:00:02.000Z",
-      "collectedAt": "2026-10-01T11:18:04.383Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-e01fc624c82b9cf7",
-      "title": "Coups, blessures, plaintes : que sait-on des heurts entre élus LFI et policiers dans la mairie de Grenoble ?",
-      "url": "https://www.liberation.fr/checknews/coups-blessures-plaintes-que-sait-on-des-heurts-entre-elus-lfi-et-policiers-dans-la-mairie-de-grenoble-20260930_6QLBDGNHLRGZLFT3VKJNSF6XIA/",
-      "publisher": "Libération",
-      "publishedAt": "2026-09-30T18:52:37.000Z",
-      "collectedAt": "2026-10-01T11:18:04.942Z",
       "likelyCandidates": []
     }
   ]
