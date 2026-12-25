@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-24T12:03:30.517Z",
+  "generatedAt": "2026-12-25T11:54:05.435Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1292,6 +1292,42 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-f55fa1cb263ce615",
+      "title": "Jésus serait né en moins 7 avant lui-même, ou pourquoi nous devrions fêter l’année 2034",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-25T09:00:11.000Z",
+      "collectedAt": "2026-12-25T11:54:03.725Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-326a2c25643a7915",
+      "title": "L’engueulade de Noël : « tonton raciste », « cousine woke », « le beauf », ou la guerre annuelle des stéréotypes",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/l-engueulade-de-noel-tonton-raciste-cousine-woke-le-beauf-ou-la-guerre-annuelle-des-stereotypes_6825231_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-25T05:00:12.000Z",
+      "collectedAt": "2026-12-25T11:54:03.725Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-cafd0103f8f079cc",
+      "title": "Derrière ces vidéos racistes sur de prétendues menaces sur Noël, vues des millions de fois, un vaste réseau de désinformation",
+      "url": "https://www.liberation.fr/checknews/derriere-ces-videos-racistes-sur-de-pretendues-menaces-sur-noel-vues-des-millions-de-fois-un-vaste-reseau-de-desinformation-20261224_3BZLWMNHJFAEHDU5NB2F7SY44U/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-24T17:25:45.000Z",
+      "collectedAt": "2026-12-25T11:54:05.430Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-451ee9428bb0b21d",
+      "title": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-24T13:00:17.000Z",
+      "collectedAt": "2026-12-25T11:54:03.725Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-checknews-b1c81f44c8566964",
       "title": "Maintien de l’ordre : dans quel contexte des chiens ont-ils été déployés par la police lors de la manifestation du 19 décembre à Paris ?",
@@ -4012,42 +4048,6 @@
       "url": "https://www.liberation.fr/checknews/les-ia-generatives-peuvent-elles-apprendre-a-berner-pangram-20261002_TIP4QBJQWFGP5BGSS6SKES2MDI/",
       "publisher": "Libération",
       "publishedAt": "2026-10-02T10:33:28.000Z",
-      "collectedAt": "2026-10-02T10:50:22.601Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-vrai-ou-faux-f785a2b8bb2ced06",
-      "title": "VRAI OU FAUX. Salaire des enseignants, imp&#xF4;t sur la fortune, dividendes... On a v&#xE9;rifi&#xE9; six affirmations des candidats &#xE0; la primaire de la gauche lors de leur d&#xE9;bat",
-      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-salaire-des-enseignants-impot-sur-la-fortune-dividendes-on-a-verifie-six-affirmations-des-candidats-a-la-primaire-de-la-gauche-lors-de-leur-debat_8218897.html#xtor=RSS-3-%5Bgeneral%5D",
-      "publisher": "franceinfo",
-      "publishedAt": "2026-10-02T04:05:48.000Z",
-      "collectedAt": "2026-10-02T10:50:21.993Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-817b8d7ba8cfb1ca",
-      "title": "Ce que contient le projet de budget 2027 annoncé par le gouvernement Lecornu",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/10/01/ce-que-contient-le-projet-de-budget-2027-annonce-par-le-gouvernement-lecornu_6786574_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-10-01T17:32:32.000Z",
-      "collectedAt": "2026-10-02T10:50:20.009Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-0c887417da380136",
-      "title": "A Saint-Denis, une lycéenne a-t-elle été blessée à l’acide par des «agresseurs violents», comme l’affirme Sébastien Lecornu ?",
-      "url": "https://www.liberation.fr/checknews/a-saint-denis-une-lyceenne-a-t-elle-ete-blessee-a-lacide-par-des-agresseurs-violents-comme-laffirme-sebastien-lecornu-20261001_KJ2S3IQRSJHTFFV3RWCGXXR6RY/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-01T15:55:40.000Z",
-      "collectedAt": "2026-10-02T10:50:22.601Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-cca0db9c70f6b6dc",
-      "title": "Non, des personnels d’un lycée de Marseille n’ont pas été «aspergés d’essence», comme l’affirme le ministre de l’Education nationale",
-      "url": "https://www.liberation.fr/checknews/non-des-personnels-dun-lycee-de-marseille-nont-pas-ete-asperges-dessence-comme-laffirme-le-ministre-de-leducation-nationale-20261001_HRRNV4EYNBGZ3LUVNUMSCOZBIQ/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-01T15:18:55.000Z",
       "collectedAt": "2026-10-02T10:50:22.601Z",
       "likelyCandidates": []
     }
