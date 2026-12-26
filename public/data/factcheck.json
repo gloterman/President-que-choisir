@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-25T11:54:05.435Z",
+  "generatedAt": "2026-12-26T11:24:38.742Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1292,6 +1292,15 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-128c056e94b354fb",
+      "title": "Quiz de fin d’année : saurez-vous identifier ce que représentent ces cartes et graphiques ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/26/quiz-de-fin-d-annee-saurez-vous-identifier-ce-que-representent-ces-cartes-et-graphiques_6825489_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-26T10:30:08.000Z",
+      "collectedAt": "2026-12-26T11:24:36.036Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-f55fa1cb263ce615",
       "title": "Jésus serait né en moins 7 avant lui-même, ou pourquoi nous devrions fêter l’année 2034",
@@ -4041,15 +4050,6 @@
       "likelyCandidates": [
         "bardella"
       ]
-    },
-    {
-      "id": "veille-checknews-79d60f4533acccef",
-      "title": "Les IA génératives peuvent-elles apprendre à berner Pangram ?",
-      "url": "https://www.liberation.fr/checknews/les-ia-generatives-peuvent-elles-apprendre-a-berner-pangram-20261002_TIP4QBJQWFGP5BGSS6SKES2MDI/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-02T10:33:28.000Z",
-      "collectedAt": "2026-10-02T10:50:22.601Z",
-      "likelyCandidates": []
     }
   ]
 }
