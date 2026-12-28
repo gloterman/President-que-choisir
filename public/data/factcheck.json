@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T11:32:34.536Z",
+  "generatedAt": "2026-12-28T13:51:14.132Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1292,6 +1292,15 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-1b2ea5009c3ac919",
+      "title": "Ce qu’il faut retenir de l’actualité du week-end des 26 et 27 décembre",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-26-et-27-decembre_6825897_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-27T17:00:17.000Z",
+      "collectedAt": "2026-12-28T13:51:10.507Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-bdf2420f7f1e6817",
       "title": "Les romans préférés des lecteurs du « Monde » en 2026",
@@ -4038,15 +4047,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-10-04T08:00:08.000Z",
       "collectedAt": "2026-10-04T10:50:30.443Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-c617a3c4617b53c4",
-      "title": "Vol Flydubai : non, la différence de couleur des semelles sur deux photos ne prouve pas une mise en scène",
-      "url": "https://www.liberation.fr/checknews/vol-flydubai-non-la-difference-de-couleur-des-semelles-sur-deux-photos-ne-prouve-pas-une-mise-en-scene-20261002_SETZRUNLPFBKVKGZT6Y6VVU7QM/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-02T16:53:55.000Z",
-      "collectedAt": "2026-10-03T10:10:09.688Z",
       "likelyCandidates": []
     }
   ]
