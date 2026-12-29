@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T13:51:14.132Z",
+  "generatedAt": "2026-12-29T13:14:48.273Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1292,6 +1292,42 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-checknews-f99b9b1fcc1c0f89",
+      "title": "Frappes américaines contre Cuba : les photos de drones publiées par Trump montrent-elles vraiment des armes «redoutables» et «sophistiquées» ?",
+      "url": "https://www.liberation.fr/checknews/frappes-americaines-contre-cuba-les-photos-de-drones-publiees-par-trump-montrent-elles-vraiment-des-armes-redoutables-et-sophistiquees-20261229_RJVZRO35NNEUBIPPUR5UR2DU6E/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-29T07:55:11.000Z",
+      "collectedAt": "2026-12-29T13:14:48.268Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-4a8e4a64229c822d",
+      "title": "Frappe américaine contre Cuba : la chronologie de la montée en tension sous Donald Trump",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/frappe-americaine-contre-cuba-la-chronologie-de-la-montee-en-tension-sous-donald-trump_6826088_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-28T19:00:07.000Z",
+      "collectedAt": "2026-12-29T13:14:46.952Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-4f02e505af133d1a",
+      "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/dans-quelles-conditions-les-etats-unis-ont-ils-le-droit-de-mener-une-action-militaire-contre-un-autre-pays_6826079_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-28T17:37:38.000Z",
+      "collectedAt": "2026-12-29T13:14:46.952Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-67aa2a8febbdcecd",
+      "title": "La France à l’heure du déclassement : le « déclin français », une notion aussi vieille que la Révolution française",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-le-declin-francais-une-notion-aussi-vieille-que-la-revolution-francaise_6826065_823448.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-28T15:00:10.000Z",
+      "collectedAt": "2026-12-29T13:14:46.952Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-decodeurs-1b2ea5009c3ac919",
       "title": "Ce qu’il faut retenir de l’actualité du week-end des 26 et 27 décembre",
@@ -4011,42 +4047,6 @@
       "publisher": "Le Monde",
       "publishedAt": "2026-10-05T17:55:52.000Z",
       "collectedAt": "2026-10-06T11:39:35.719Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-66f39d5d1db330e9",
-      "title": "Ce qu’il faut retenir de l’actualité du week-end des 3 et 4 octobre",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/10/04/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-3-et-4-octobre_6788324_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-10-04T17:10:55.000Z",
-      "collectedAt": "2026-10-05T11:58:54.623Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-6d1625dd315eae04",
-      "title": "Comment une faille logicielle a entraîné des fuites de données de l’Etat, touchant jusqu’à l’agence de cybersécurité",
-      "url": "https://www.liberation.fr/checknews/comment-une-faille-logicielle-a-entraine-des-fuites-de-donnees-de-letat-touchant-jusqua-lagence-de-cybersecurite-20261004_QKGW47ZOFJE2XA54VDLN3EXCJ4/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-04T14:36:00.000Z",
-      "collectedAt": "2026-10-05T11:58:56.611Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-6b7eb653522281a9",
-      "title": "Dans les coulisses de Viginum, la cellule gouvernementale d’experts qui traque les ingérences étrangères sur Internet",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/10/04/a-viginum-les-analystes-cherchent-a-anticiper-les-ingerences-etrangeres-si-on-s-arrete-a-la-menace-prorusse-on-se-coupe-d-une-partie-du-sujet_6788259_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-10-04T12:00:06.000Z",
-      "collectedAt": "2026-10-05T11:58:54.623Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-332f5d25a343754f",
-      "title": "Présidentielle 2027 : pourquoi la CSG divise autant les candidats",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/10/04/presidentielle-2027-pourquoi-la-csg-divise-autant-les-candidats_6788112_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-10-04T08:00:08.000Z",
-      "collectedAt": "2026-10-04T10:50:30.443Z",
       "likelyCandidates": []
     }
   ]
