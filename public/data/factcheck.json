@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T13:14:48.273Z",
+  "generatedAt": "2026-12-30T12:28:48.571Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1292,6 +1292,51 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-29ee66e66beb4b9d",
+      "title": "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/les-bandes-dessinees-et-mangas-preferes-des-lecteurs-du-monde-en-2026_6826586_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-30T12:00:06.000Z",
+      "collectedAt": "2026-12-30T12:28:42.227Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-a7c5e2cfd8911420",
+      "title": "«You Can See Everything» : Elizabeth Holmes peut-elle vraiment affirmer n’avoir jamais sciemment menti ?",
+      "url": "https://www.liberation.fr/checknews/you-can-see-everything-elizabeth-holmes-peut-elle-vraiment-affirmer-navoir-jamais-sciemment-menti-20261230_UNA6JIA5TNA5RNN6ASHLYZL4TM/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-30T06:11:00.000Z",
+      "collectedAt": "2026-12-30T12:28:48.564Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-decodeurs-617200bcd40d67f3",
+      "title": "Les films préférés des lecteurs du « Monde » en 2026",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/29/les-films-preferes-des-lecteurs-du-monde-en-2026_6826285_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2026-12-29T17:00:14.000Z",
+      "collectedAt": "2026-12-30T12:28:42.227Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-151007fb780bdd5a",
+      "title": "Que sait-on des trois cas de Mers-CoV détectés en Chine ?",
+      "url": "https://www.liberation.fr/checknews/que-sait-on-des-trois-cas-de-mers-cov-detectes-en-chine-20261229_5DOZTXC7FJBLHB6SKC5BBSVVLE/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-29T14:33:00.000Z",
+      "collectedAt": "2026-12-30T12:28:48.564Z",
+      "likelyCandidates": []
+    },
+    {
+      "id": "veille-checknews-d9084c945705278f",
+      "title": "Frappes américaines à Cuba : ce que révèlent les images prises après le bombardement",
+      "url": "https://www.liberation.fr/checknews/frappes-americaines-a-cuba-ce-que-revelent-les-images-prises-apres-la-frappe-20261229_WZRZFWZOJVCCTJWYOKSFRKGLMI/",
+      "publisher": "Libération",
+      "publishedAt": "2026-12-29T13:33:07.000Z",
+      "collectedAt": "2026-12-30T12:28:48.564Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-checknews-f99b9b1fcc1c0f89",
       "title": "Frappes américaines contre Cuba : les photos de drones publiées par Trump montrent-elles vraiment des armes «redoutables» et «sophistiquées» ?",
@@ -4002,51 +4047,6 @@
       "publisher": "Libération",
       "publishedAt": "2026-10-06T18:37:50.000Z",
       "collectedAt": "2026-10-07T11:28:09.627Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-4e90161cf74535d9",
-      "title": "A Metz, la jeune fille touchée à la poitrine par un policier aurait «réfuté» toute agression sexuelle, selon le parquet",
-      "url": "https://www.liberation.fr/checknews/a-metz-la-jeune-fille-touchee-a-la-poitrine-par-un-policier-aurait-refute-toute-agression-sexuelle-selon-le-parquet-20261006_BK36GW2W3VEXTDEKMV3UG2LI34/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-06T16:19:00.000Z",
-      "collectedAt": "2026-10-07T11:28:09.628Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-f715f93072b6e782",
-      "title": "Policiers gazant des lycéens depuis une voiture à Troyes : de nouvelles vidéos mettent à mal la version de la préfecture",
-      "url": "https://www.liberation.fr/checknews/policiers-gazant-des-lyceens-depuis-une-voiture-a-troyes-de-nouvelles-videos-mettent-a-mal-la-version-de-la-prefecture-20261006_RBIFCG6KUFG7RPGQJBQP5SLDWQ/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-06T15:36:50.000Z",
-      "collectedAt": "2026-10-07T11:28:09.628Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-fe92f1b208976223",
-      "title": "Rima Hassan a-t-elle renversé et piétiné les drapeaux d’Israël et de l’UE lors d’un hommage aux victimes du 7 Octobre au Parlement européen ?",
-      "url": "https://www.liberation.fr/checknews/rima-hassan-a-t-elle-renverse-et-pietine-les-drapeaux-disrael-et-de-lue-lors-dun-hommage-aux-victimes-du-7-octobre-au-parlement-europeen-20261006_4MJUU73SM5DGXBVOSWYL3SQHOA/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-06T12:59:13.000Z",
-      "collectedAt": "2026-10-07T11:28:09.628Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-checknews-79ee25d412ce1e16",
-      "title": "Guyancourt : l’action de la Coordination rurale, qui a déversé des déchets devant un centre des impôts, a-t-elle conduit à des interpellations ?",
-      "url": "https://www.liberation.fr/checknews/guyancourt-laction-de-la-coordination-rurale-qui-a-deverse-des-dechets-devant-un-centre-des-impots-a-t-elle-conduit-a-des-interpellations-20261006_4DXPCSA7ARHEHA4CSVOLSSX7E4/",
-      "publisher": "Libération",
-      "publishedAt": "2026-10-06T10:23:43.000Z",
-      "collectedAt": "2026-10-06T11:39:40.009Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-b8ce5b8d9aec61c3",
-      "title": "Sénatoriales : quels sont les nouveaux groupes au Palais du Luxembourg ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/10/05/senatoriales-quels-sont-les-nouveaux-groupes-au-palais-du-luxembourg_6788573_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-10-05T17:55:52.000Z",
-      "collectedAt": "2026-10-06T11:39:35.719Z",
       "likelyCandidates": []
     }
   ]
