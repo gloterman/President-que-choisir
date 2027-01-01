@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T12:50:36.668Z",
+  "generatedAt": "2027-01-01T13:21:43.386Z",
   "accounts": [
     {
       "candidateId": "melenchon",
@@ -1298,6 +1298,15 @@
   ],
   "verifications": [],
   "watch": [
+    {
+      "id": "veille-decodeurs-f5c847ad511fd039",
+      "title": "Le calendrier des jours fériés en 2027 (et pour les années suivantes)",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/le-calendrier-des-jours-feries-en-2027-et-pour-les-annees-suivantes_6827177_4355770.html",
+      "publisher": "Le Monde",
+      "publishedAt": "2027-01-01T04:00:05.000Z",
+      "collectedAt": "2027-01-01T13:21:40.646Z",
+      "likelyCandidates": []
+    },
     {
       "id": "veille-checknews-9fed589596e68d08",
       "title": "Le pirate du site de l’Assemblée nationale revendique une cyberattaque de Parcoursup",
@@ -4042,15 +4051,6 @@
       "publisher": "franceinfo",
       "publishedAt": "2026-10-08T17:00:02.000Z",
       "collectedAt": "2026-10-09T11:36:51.105Z",
-      "likelyCandidates": []
-    },
-    {
-      "id": "veille-decodeurs-7a7da64c03f04ff8",
-      "title": "Blocages, manifestations : quelles sont les pratiques autorisées pour les forces de l’ordre ?",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/10/08/blocages-manifestations-quelles-sont-les-pratiques-autorisees-pour-les-forces-de-l-ordre_6790209_4355770.html",
-      "publisher": "Le Monde",
-      "publishedAt": "2026-10-08T12:52:47.000Z",
-      "collectedAt": "2026-10-09T11:36:49.804Z",
       "likelyCandidates": []
     }
   ]
